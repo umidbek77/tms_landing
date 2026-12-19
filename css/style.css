@@ -983,112 +983,290 @@ button {
   }
 }
 
-/* ---------- steps ---------- */
+/* ---------- how it works: looping stepper ---------- */
 .how {
   position: relative;
   overflow: hidden;
-  background:
-    radial-gradient(640px 320px at 50% 0%, rgb(56 189 248 / 0.16), transparent 65%),
-    linear-gradient(rgb(255 255 255 / 0.035) 1px, transparent 1px) 0 0 / 44px 44px,
-    linear-gradient(90deg, rgb(255 255 255 / 0.035) 1px, transparent 1px) 0 0 / 44px 44px,
-    var(--navy);
+  padding: 48px 0 52px;
+  background: var(--navy);
 }
-.steps {
+.how__bg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.how__grid {
+  position: absolute;
+  inset: -80px 0;
+  background:
+    linear-gradient(rgb(255 255 255 / 0.04) 1px, transparent 1px) 0 0 / 44px 44px,
+    linear-gradient(90deg, rgb(255 255 255 / 0.04) 1px, transparent 1px) 0 0 / 44px 44px;
+  mask-image: radial-gradient(70% 90% at 50% 50%, #000, transparent);
+}
+.how__orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(70px);
+}
+.how__orb--1 {
+  width: 420px;
+  height: 420px;
+  left: -90px;
+  top: -140px;
+  background: rgb(37 99 235 / 0.5);
+}
+.how__orb--2 {
+  width: 380px;
+  height: 380px;
+  right: -80px;
+  bottom: -160px;
+  background: rgb(56 189 248 / 0.32);
+}
+.how__inner {
+  position: relative;
+}
+.how .head {
+  margin-bottom: 36px;
+}
+
+.stepper {
+  position: relative;
+  --cycle: 10s;
+}
+.stepper__track {
+  position: absolute;
+  top: 28px;
+  left: 16.667%;
+  right: 16.667%;
+  height: 4px;
+  border-radius: 4px;
+  background: rgb(255 255 255 / 0.14);
+}
+.stepper__fill {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 100%;
+  border-radius: 4px;
+  background: linear-gradient(90deg, #38bdf8, #2563eb);
+  box-shadow: 0 0 18px rgb(56 189 248 / 0.7);
+  animation: fillX var(--cycle) ease-in-out infinite;
+}
+.stepper__dot {
+  position: absolute;
+  top: 50%;
+  left: 100%;
+  width: 18px;
+  height: 18px;
+  margin: -9px 0 0 -9px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow:
+    0 0 0 4px rgb(56 189 248 / 0.45),
+    0 0 22px 4px rgb(56 189 248 / 0.9);
+  animation: dotX var(--cycle) ease-in-out infinite;
+}
+.stepper__list {
   position: relative;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 22px;
+  gap: 24px;
 }
-.step {
-  position: relative;
+.sstep {
   display: flex;
   flex-direction: column;
-  gap: 10px;
-  padding: 24px 24px 22px;
-  border-radius: 20px;
-  background: linear-gradient(180deg, rgb(255 255 255 / 0.09), rgb(255 255 255 / 0.03));
-  border: 1px solid rgb(255 255 255 / 0.14);
-  backdrop-filter: blur(6px);
-  transition:
-    transform 0.25s,
-    border-color 0.25s,
-    background 0.25s;
+  align-items: center;
+  text-align: center;
+  gap: 16px;
 }
-.step:not(:last-child)::after {
-  content: '›';
-  position: absolute;
-  z-index: 2;
-  top: 38px;
-  right: -26px;
-  width: 30px;
-  height: 30px;
+.sstep__node {
+  position: relative;
+  z-index: 1;
+  width: 60px;
+  height: 60px;
   border-radius: 50%;
   display: grid;
   place-items: center;
-  font-size: 1.3rem;
-  line-height: 1;
-  color: #7dd3fc;
-  background: var(--navy);
-  border: 1px solid rgb(125 211 252 / 0.5);
-}
-.step:hover {
-  transform: translateY(-5px);
-  border-color: rgb(125 211 252 / 0.5);
-  background: linear-gradient(180deg, rgb(255 255 255 / 0.13), rgb(255 255 255 / 0.04));
-}
-.step__top {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  margin-bottom: 8px;
-}
-.step__ico {
-  width: 56px;
-  height: 56px;
-  border-radius: 16px;
-  display: grid;
-  place-items: center;
-  background: linear-gradient(160deg, #38bdf8, #2563eb);
-  box-shadow: 0 12px 28px -10px rgb(56 189 248 / 0.8);
   color: #fff;
+  background: linear-gradient(160deg, #38bdf8, #2563eb);
+  box-shadow:
+    0 0 0 6px rgb(10 26 63 / 1),
+    0 0 0 8px rgb(56 189 248 / 0.4),
+    0 14px 30px -10px rgb(56 189 248 / 0.9);
 }
-.step__ico svg {
-  width: 1.55rem;
-  height: 1.55rem;
+.sstep__node svg {
+  width: 1.6rem;
+  height: 1.6rem;
 }
-.step__n {
-  font-family: var(--font-head);
-  font-weight: 800;
-  font-size: 2.6rem;
-  line-height: 1;
-  color: transparent;
-  -webkit-text-stroke: 1.5px rgb(125 211 252 / 0.55);
+.sstep__body {
+  max-width: 340px;
 }
-.step h3 {
+.sstep h3 {
   font-size: 1.2rem;
+  margin-bottom: 6px;
 }
-.step p {
+.sstep p {
   color: rgb(255 255 255 / 0.72);
-  font-size: 0.96rem;
-  flex: 1;
+  font-size: 0.95rem;
 }
-.step__tag {
-  align-self: flex-start;
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  margin-top: 6px;
-  padding: 6px 12px;
-  border-radius: 999px;
-  font-size: 0.8rem;
-  font-weight: 600;
-  color: #bfe3ff;
-  background: rgb(56 189 248 / 0.14);
-  border: 1px solid rgb(56 189 248 / 0.28);
+
+/* Each step lights up when the dot reaches it; everything fades and the loop restarts. */
+.sstep--2 .sstep__node {
+  animation: node2 var(--cycle) ease-in-out infinite;
 }
-.step__tag svg {
-  width: 0.95rem;
-  height: 0.95rem;
+.sstep--3 .sstep__node {
+  animation: node3 var(--cycle) ease-in-out infinite;
+}
+.sstep--1 .sstep__node {
+  animation: node1 var(--cycle) ease-in-out infinite;
+}
+.sstep--1 .sstep__body {
+  animation: text1 var(--cycle) ease-in-out infinite;
+}
+.sstep--2 .sstep__body {
+  animation: text2 var(--cycle) ease-in-out infinite;
+}
+.sstep--3 .sstep__body {
+  animation: text3 var(--cycle) ease-in-out infinite;
+}
+
+@keyframes dotX {
+  0%,
+  6% {
+    left: 0%;
+  }
+  40%,
+  56% {
+    left: 50%;
+  }
+  90%,
+  100% {
+    left: 100%;
+  }
+}
+@keyframes fillX {
+  0%,
+  6% {
+    width: 0%;
+  }
+  40%,
+  56% {
+    width: 50%;
+  }
+  90%,
+  100% {
+    width: 100%;
+  }
+}
+@keyframes dotY {
+  0%,
+  6% {
+    top: 0%;
+  }
+  40%,
+  56% {
+    top: 50%;
+  }
+  90%,
+  100% {
+    top: 100%;
+  }
+}
+@keyframes fillY {
+  0%,
+  6% {
+    height: 0%;
+  }
+  40%,
+  56% {
+    height: 50%;
+  }
+  90%,
+  100% {
+    height: 100%;
+  }
+}
+@keyframes node1 {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  3% {
+    transform: scale(1.14);
+  }
+  10% {
+    transform: scale(1);
+  }
+}
+@keyframes node2 {
+  0%,
+  34% {
+    filter: grayscale(1) brightness(0.55);
+    transform: scale(0.92);
+  }
+  40% {
+    filter: none;
+    transform: scale(1.14);
+  }
+  48%,
+  97% {
+    filter: none;
+    transform: scale(1);
+  }
+  100% {
+    filter: grayscale(1) brightness(0.55);
+    transform: scale(0.92);
+  }
+}
+@keyframes node3 {
+  0%,
+  84% {
+    filter: grayscale(1) brightness(0.55);
+    transform: scale(0.92);
+  }
+  90% {
+    filter: none;
+    transform: scale(1.14);
+  }
+  97% {
+    filter: none;
+    transform: scale(1);
+  }
+  100% {
+    filter: grayscale(1) brightness(0.55);
+    transform: scale(0.92);
+  }
+}
+@keyframes text1 {
+  0%,
+  100% {
+    opacity: 1;
+  }
+}
+@keyframes text2 {
+  0%,
+  34% {
+    opacity: 0.4;
+  }
+  42%,
+  97% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0.4;
+  }
+}
+@keyframes text3 {
+  0%,
+  84% {
+    opacity: 0.4;
+  }
+  92%,
+  97% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0.4;
+  }
 }
 
 /* ---------- mobile ---------- */
@@ -1566,6 +1744,39 @@ button {
   }
 }
 @media (max-width: 860px) {
+  .stepper__track {
+    top: 30px;
+    bottom: 30px;
+    left: 28px;
+    right: auto;
+    width: 4px;
+    height: auto;
+  }
+  .stepper__fill {
+    inset: 0 0 auto 0;
+    width: 100%;
+    height: 100%;
+    animation-name: fillY;
+  }
+  .stepper__dot {
+    left: 50%;
+    top: 100%;
+    margin: -9px 0 0 -9px;
+    animation-name: dotY;
+  }
+  .stepper__list {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  .sstep {
+    flex-direction: row;
+    align-items: flex-start;
+    text-align: left;
+    gap: 18px;
+  }
+  .sstep__node {
+    flex: none;
+  }
   .burger {
     display: flex;
   }
@@ -1664,6 +1875,12 @@ button {
   }
 }
 @media (prefers-reduced-motion: reduce) {
+  [data-parallax] {
+    translate: none !important;
+  }
+  .stepper__dot {
+    display: none;
+  }
   *,
   *::before,
   *::after {

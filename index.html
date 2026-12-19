@@ -133,11 +133,11 @@
             </div>
 
             <!-- floating cards -->
-            <div class="float float--a">
+            <div class="float float--a" data-parallax="-0.06">
               <span class="float__ico float__ico--blue"><i data-lucide="navigation"></i></span>
               <div><b data-i18n="f.live">Jonli kuzatuv</b><small data-i18n="f.live2">Har 5 soniyada yangilanadi</small></div>
             </div>
-            <div class="float float--b">
+            <div class="float float--b" data-parallax="0.08">
               <span class="float__ico float__ico--green"><i data-lucide="file-down"></i></span>
               <div><b data-i18n="f.pdf">PDF hisobot</b><small data-i18n="f.pdf2">Bir bosishda tayyor</small></div>
             </div>
@@ -387,41 +387,47 @@
       </section>
 
       <!-- ============ HOW IT WORKS ============ -->
-      <section class="section section--navy how">
-        <div class="container">
+      <section class="section section--navy how" id="how">
+        <div class="how__bg" aria-hidden="true">
+          <span class="how__grid" data-parallax="0.08"></span>
+          <span class="how__orb how__orb--1" data-parallax="0.18"></span>
+          <span class="how__orb how__orb--2" data-parallax="-0.12"></span>
+        </div>
+        <div class="container how__inner">
           <div class="head head--light" data-aos="fade-up">
             <span class="eyebrow" data-i18n="hw.eyebrow">Qanday ishlaydi</span>
             <h2 data-i18n="hw.title">Boshlash uchun 3 qadam</h2>
           </div>
-          <ol class="steps">
-            <li class="step" data-aos="fade-up">
-              <div class="step__top">
-                <span class="step__ico"><i data-lucide="database"></i></span>
-                <span class="step__n">01</span>
-              </div>
-              <h3 data-i18n="hw.1t">Avtopark ma’lumotlarini kiriting</h3>
-              <p data-i18n="hw.1d">Avtomobillar, tariflar va haydovchilarni qo‘shing. Haydovchiga vaqtinchalik parol avtomatik beriladi.</p>
-              <span class="step__tag"><i data-lucide="layout-dashboard"></i><span data-i18n="hw.tag1">Boshqaruv paneli</span></span>
-            </li>
-            <li class="step" data-aos="fade-up" data-aos-delay="100">
-              <div class="step__top">
-                <span class="step__ico"><i data-lucide="smartphone"></i></span>
-                <span class="step__n">02</span>
-              </div>
-              <h3 data-i18n="hw.2t">Haydovchi ishni boshlaydi</h3>
-              <p data-i18n="hw.2d">Mobil ilovada smena ochiladi, GPS yuboriladi, buyurtmalar bajariladi.</p>
-              <span class="step__tag"><i data-lucide="smartphone"></i><span data-i18n="hw.tag2">Mobil ilova</span></span>
-            </li>
-            <li class="step" data-aos="fade-up" data-aos-delay="200">
-              <div class="step__top">
-                <span class="step__ico"><i data-lucide="line-chart"></i></span>
-                <span class="step__n">03</span>
-              </div>
-              <h3 data-i18n="hw.3t">Siz kuzatib, hisobot olasiz</h3>
-              <p data-i18n="hw.3d">Panelda hammasi real vaqtda. Davr oxirida esa tayyor PDF hisobot.</p>
-              <span class="step__tag"><i data-lucide="file-down"></i><span data-i18n="hw.tag3">PDF hisobot</span></span>
-            </li>
-          </ol>
+
+          <div class="stepper" data-aos="fade-up">
+            <div class="stepper__track" aria-hidden="true">
+              <span class="stepper__fill"></span>
+              <span class="stepper__dot"></span>
+            </div>
+            <ol class="stepper__list">
+              <li class="sstep sstep--1">
+                <span class="sstep__node"><i data-lucide="database"></i></span>
+                <div class="sstep__body">
+                  <h3 data-i18n="hw.1t">Avtopark ma’lumotlarini kiriting</h3>
+                  <p data-i18n="hw.1d">Avtomobillar, tariflar va haydovchilarni qo‘shing. Haydovchiga vaqtinchalik parol avtomatik beriladi.</p>
+                </div>
+              </li>
+              <li class="sstep sstep--2">
+                <span class="sstep__node"><i data-lucide="smartphone"></i></span>
+                <div class="sstep__body">
+                  <h3 data-i18n="hw.2t">Haydovchi ishni boshlaydi</h3>
+                  <p data-i18n="hw.2d">Mobil ilovada smena ochiladi, GPS yuboriladi, buyurtmalar bajariladi.</p>
+                </div>
+              </li>
+              <li class="sstep sstep--3">
+                <span class="sstep__node"><i data-lucide="line-chart"></i></span>
+                <div class="sstep__body">
+                  <h3 data-i18n="hw.3t">Siz kuzatib, hisobot olasiz</h3>
+                  <p data-i18n="hw.3d">Panelda hammasi real vaqtda. Davr oxirida esa tayyor PDF hisobot.</p>
+                </div>
+              </li>
+            </ol>
+          </div>
         </div>
       </section>
 
@@ -443,7 +449,7 @@
             </div>
 
             <div class="mobile__visual" data-aos="fade-left">
-              <div class="phone phone--a">
+              <div class="phone phone--a" data-parallax="-0.05">
                 <div class="phone__notch"></div>
                 <div class="phone__screen">
                   <div class="app__top"><b data-i18n="mb.hello">Salom, Jasur</b><small>90A 123 BC</small></div>
@@ -459,7 +465,7 @@
                 </div>
               </div>
 
-              <div class="phone phone--b">
+              <div class="phone phone--b" data-parallax="0.07">
                 <div class="phone__notch"></div>
                 <div class="phone__screen">
                   <div class="app__top"><b data-i18n="mb.orders">Buyurtmalar</b><small>19.12.2026</small></div>

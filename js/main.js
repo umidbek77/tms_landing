@@ -160,6 +160,32 @@
     }
   });
 
+  /* ---------- parallax: elements drift by their distance from the viewport centre ---------- */
+  const parallaxEls = $$('[data-parallax]');
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (parallaxEls.length && !reduce) {
+    let ticking = false;
+    const update = () => {
+      const mid = window.innerHeight / 2;
+      parallaxEls.forEach((el) => {
+        const rect = el.parentElement.getBoundingClientRect();
+        if (rect.bottom < -200 || rect.top > window.innerHeight + 200) return;
+        const offset = (rect.top + rect.height / 2 - mid) * parseFloat(el.dataset.parallax);
+        el.style.translate = `0 ${offset.toFixed(1)}px`;
+      });
+      ticking = false;
+    };
+    const request = () => {
+      if (!ticking) {
+        ticking = true;
+        requestAnimationFrame(update);
+      }
+    };
+    window.addEventListener('scroll', request, { passive: true });
+    window.addEventListener('resize', request);
+    update();
+  }
+
   /* ---------- misc ---------- */
   $('#year').textContent = new Date().getFullYear();
 
