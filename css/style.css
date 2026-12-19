@@ -15,7 +15,7 @@
   --line: #e4e9f2;
   --bg: #ffffff;
   --tint: #f5f8fd;
-  --radius: 16px;
+  --radius: 8px;
   --shadow: 0 18px 50px -18px rgb(15 37 87 / 0.28);
   --font: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --font-head: 'Manrope', 'Inter', system-ui, sans-serif;
@@ -93,7 +93,7 @@ button {
   justify-content: center;
   gap: 8px;
   border: 1px solid transparent;
-  border-radius: 12px;
+  border-radius: 8px;
   font-weight: 600;
   padding: 11px 20px;
   transition:
@@ -126,7 +126,7 @@ button {
 .btn--sm {
   padding: 8px 14px;
   font-size: 0.9rem;
-  border-radius: 10px;
+  border-radius: 8px;
 }
 .btn--lg {
   padding: 14px 26px;
@@ -177,7 +177,7 @@ button {
   font-weight: 800;
 }
 .brand img {
-  border-radius: 9px;
+  border-radius: 8px;
 }
 .nav {
   display: flex;
@@ -200,7 +200,7 @@ button {
 .lang {
   display: inline-flex;
   background: rgb(255 255 255 / 0.1);
-  border-radius: 10px;
+  border-radius: 8px;
   padding: 3px;
 }
 .lang button {
@@ -221,7 +221,7 @@ button {
   width: 42px;
   height: 42px;
   border: 0;
-  border-radius: 10px;
+  border-radius: 8px;
   background: rgb(255 255 255 / 0.1);
   padding: 0 11px;
   flex-direction: column;
@@ -338,7 +338,7 @@ button {
   background: #fff;
   border: 1px solid #cfe0fb;
   padding: 6px 14px 6px 10px;
-  border-radius: 999px;
+  border-radius: 8px;
   margin-bottom: 16px;
 }
 .badge svg {
@@ -434,7 +434,7 @@ button {
   backdrop-filter: blur(8px);
   color: var(--ink);
   padding: 12px 16px;
-  border-radius: 14px;
+  border-radius: 8px;
   box-shadow: var(--shadow);
   border: 1px solid #e3ebf8;
   animation: bob 5s ease-in-out infinite;
@@ -459,7 +459,7 @@ button {
 .float__ico {
   width: 38px;
   height: 38px;
-  border-radius: 11px;
+  border-radius: 8px;
   display: grid;
   place-items: center;
   font-size: 1.2rem;
@@ -481,7 +481,7 @@ button {
 /* ---------- window mockup ---------- */
 .win {
   background: #fff;
-  border-radius: 18px;
+  border-radius: 8px;
   box-shadow:
     0 30px 70px -20px rgb(2 8 30 / 0.55),
     0 0 0 1px rgb(15 37 87 / 0.08);
@@ -536,7 +536,7 @@ button {
 .side__i {
   width: 34px;
   height: 34px;
-  border-radius: 10px;
+  border-radius: 8px;
   display: grid;
   place-items: center;
   color: rgb(255 255 255 / 0.55);
@@ -566,7 +566,7 @@ button {
 .kpi {
   background: #fff;
   border: 1px solid var(--line);
-  border-radius: 12px;
+  border-radius: 8px;
   padding: 10px 12px;
 }
 .kpi small {
@@ -598,7 +598,7 @@ button {
 .panel {
   background: #fff;
   border: 1px solid var(--line);
-  border-radius: 12px;
+  border-radius: 8px;
   padding: 12px 14px;
 }
 .panel__head {
@@ -630,7 +630,7 @@ button {
   gap: 10px;
   background: #fff;
   border: 1px solid var(--line);
-  border-radius: 10px;
+  border-radius: 8px;
   padding: 8px 12px;
   font-size: 0.78rem;
 }
@@ -659,7 +659,7 @@ button {
   font-size: 0.68rem;
   font-weight: 700;
   padding: 3px 9px;
-  border-radius: 999px;
+  border-radius: 8px;
   white-space: nowrap;
 }
 .pill--blue {
@@ -807,7 +807,7 @@ button {
 .card {
   background: #fff;
   border: 1px solid var(--line);
-  border-radius: 20px;
+  border-radius: 8px;
   padding: 26px;
   display: grid;
   grid-template-columns: auto 1fr;
@@ -827,7 +827,7 @@ button {
 .card .ico {
   width: 42px;
   height: 42px;
-  border-radius: 12px;
+  border-radius: 8px;
   font-size: 1.2rem;
 }
 .card h3 {
@@ -843,7 +843,7 @@ button {
 .ico {
   width: 52px;
   height: 52px;
-  border-radius: 15px;
+  border-radius: 8px;
   display: grid;
   place-items: center;
   font-size: 1.5rem;
@@ -899,7 +899,7 @@ button {
   color: var(--muted);
   font-weight: 600;
   padding: 10px 22px;
-  border-radius: 999px;
+  border-radius: 8px;
   transition: 0.2s;
 }
 .tab:hover {
@@ -983,7 +983,7 @@ button {
   font-size: 0.78rem;
   padding: 8px;
   border: 1px solid var(--line);
-  border-radius: 10px;
+  border-radius: 8px;
 }
 .mon__item b,
 .mon__item small {
@@ -1009,7 +1009,7 @@ button {
 }
 .chip {
   padding: 5px 13px;
-  border-radius: 999px;
+  border-radius: 8px;
   border: 1px solid var(--line);
   background: #fff;
   color: var(--muted);
@@ -1028,7 +1028,7 @@ button {
   align-items: center;
   background: #fff;
   border: 1px solid var(--line);
-  border-radius: 10px;
+  border-radius: 8px;
   padding: 10px 12px;
   margin-bottom: 7px;
 }
@@ -1071,7 +1071,7 @@ button {
   gap: 9px;
   background: #fff;
   border: 1px solid var(--line);
-  border-radius: 12px;
+  border-radius: 8px;
   padding: 16px;
 }
 .skeleton i {
@@ -1390,7 +1390,7 @@ button {
   gap: clamp(24px, 4vw, 64px);
   align-items: center;
   padding: clamp(28px, 4vw, 56px) clamp(24px, 5vw, 72px);
-  border-radius: 28px;
+  border-radius: 8px;
   border: 1px solid #d6e3fb;
   background:
     radial-gradient(520px 320px at 100% 100%, rgb(56 189 248 / 0.22), transparent 65%),
@@ -1421,7 +1421,7 @@ button {
   gap: 12px;
   background: rgb(255 255 255 / 0.85);
   border: 1px solid #dbe6fa;
-  border-radius: 14px;
+  border-radius: 8px;
   padding: 14px;
   font-size: 0.92rem;
   font-weight: 500;
@@ -1433,7 +1433,7 @@ button {
   flex: none;
   width: 38px;
   height: 38px;
-  border-radius: 11px;
+  border-radius: 8px;
   display: grid;
   place-items: center;
   background: linear-gradient(180deg, #3b82f6, var(--blue));
@@ -1477,7 +1477,7 @@ button {
   translate: -50% 0;
   width: 72px;
   height: 19px;
-  border-radius: 12px;
+  border-radius: 8px;
   background: #0b1220;
   z-index: 2;
 }
@@ -1504,7 +1504,7 @@ button {
   align-items: center;
   gap: 9px;
   background: #fff;
-  border-radius: 13px;
+  border-radius: 8px;
   padding: 9px 10px;
   border: 1px solid var(--line);
 }
@@ -1527,7 +1527,7 @@ button {
 }
 .app__map {
   width: 100%;
-  border-radius: 13px;
+  border-radius: 8px;
 }
 .app__order {
   display: flex;
@@ -1535,7 +1535,7 @@ button {
   align-items: center;
   gap: 8px;
   background: #fff;
-  border-radius: 13px;
+  border-radius: 8px;
   padding: 10px;
   border: 1px solid var(--line);
   font-size: 0.76rem;
@@ -1553,7 +1553,7 @@ button {
   font-weight: 700;
   font-size: 0.72rem;
   padding: 8px 11px;
-  border-radius: 9px;
+  border-radius: 8px;
 }
 .app__list {
   display: grid;
@@ -1566,7 +1566,7 @@ button {
   gap: 9px;
   background: #fff;
   border: 1px solid var(--line);
-  border-radius: 12px;
+  border-radius: 8px;
   padding: 10px;
   font-size: 0.78rem;
 }
@@ -1587,7 +1587,7 @@ button {
   align-items: center;
   background: var(--navy);
   color: #fff;
-  border-radius: 13px;
+  border-radius: 8px;
   padding: 11px 12px;
   margin-top: 2px;
 }
@@ -1612,7 +1612,7 @@ button {
 .faq details {
   background: #fff;
   border: 1px solid var(--line);
-  border-radius: 14px;
+  border-radius: 8px;
   padding: 0 22px;
   transition: border-color 0.2s;
 }
@@ -1686,7 +1686,7 @@ button {
   width: 38px;
   height: 38px;
   padding: 9px;
-  border-radius: 11px;
+  border-radius: 8px;
   background: rgb(255 255 255 / 0.1);
   color: #7dd3fc;
   flex: none;
@@ -1694,7 +1694,7 @@ button {
 .form {
   background: #fff;
   color: var(--ink);
-  border-radius: 22px;
+  border-radius: 8px;
   padding: 32px;
   box-shadow: 0 40px 80px -30px rgb(0 0 0 / 0.6);
   display: grid;
@@ -1723,7 +1723,7 @@ button {
   color: inherit;
   background: #f7f9fd;
   border: 1.5px solid var(--line);
-  border-radius: 12px;
+  border-radius: 8px;
   padding: 12px 14px;
   transition:
     border-color 0.2s,
@@ -1805,7 +1805,7 @@ button {
   background: var(--navy);
   color: #fff;
   padding: 13px 22px;
-  border-radius: 12px;
+  border-radius: 8px;
   box-shadow: var(--shadow);
   transition:
     translate 0.4s,
