@@ -756,20 +756,20 @@ button {
 .pairs {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 22px;
+  gap: 12px;
 }
 .pair {
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 2px;
   align-items: stretch;
 }
 .pair__bad,
 .pair__good {
   display: flex;
-  gap: 14px;
+  gap: 12px;
   align-items: flex-start;
-  padding: 20px;
+  padding: 14px 16px;
   border-radius: var(--radius);
   font-weight: 500;
 }
@@ -794,21 +794,21 @@ button {
 .pair__arrow {
   align-self: center;
   color: var(--muted);
-  width: 1.4rem;
-  height: 1.4rem;
+  width: 1.2rem;
+  height: 1.2rem;
 }
 
 /* cards */
 .cards {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 24px;
+  gap: 12px;
 }
 .card {
   background: #fff;
   border: 1px solid var(--line);
   border-radius: 8px;
-  padding: 26px;
+  padding: 20px 22px;
   display: grid;
   grid-template-columns: auto 1fr;
   align-content: start;
@@ -836,7 +836,7 @@ button {
 }
 .card p {
   grid-column: 1 / -1;
-  margin-top: 8px;
+  margin-top: 6px;
   color: var(--muted);
   font-size: 0.96rem;
 }
@@ -1408,6 +1408,18 @@ button {
 }
 
 /* ---------- mobile ---------- */
+#problem.section {
+  padding: 32px 0 28px;
+}
+#problem .head {
+  margin-bottom: 18px;
+}
+#features.section {
+  padding: 32px 0;
+}
+#features .head {
+  margin-bottom: 20px;
+}
 #mobile.section {
   padding: 0;
   overflow-x: clip;
