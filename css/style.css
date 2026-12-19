@@ -279,7 +279,7 @@ button {
 /* ---------- hero (light) ---------- */
 .hero {
   position: relative;
-  padding: 100px 0 36px;
+  padding: 96px 0 28px;
   overflow: hidden;
   background: linear-gradient(180deg, #eaf3ff 0%, #f6faff 55%, #fff 100%);
 }
@@ -319,24 +319,27 @@ button {
 .hero .container {
   position: relative;
 }
+.hero__grid {
+  display: grid;
+  grid-template-columns: 0.92fr 1.08fr;
+  gap: clamp(8px, 2vw, 32px);
+  align-items: center;
+}
 .hero__copy {
-  max-width: 1120px;
-  margin: 0 auto;
-  text-align: center;
+  max-width: 600px;
 }
 .badge {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  font-size: 0.84rem;
+  font-size: 0.82rem;
   font-weight: 600;
   color: var(--blue-2);
   background: #fff;
   border: 1px solid #cfe0fb;
-  box-shadow: 0 6px 18px -10px rgb(37 99 235 / 0.6);
-  padding: 7px 16px 7px 12px;
+  padding: 6px 14px 6px 10px;
   border-radius: 999px;
-  margin-bottom: 20px;
+  margin-bottom: 16px;
 }
 .badge svg {
   width: 1rem;
@@ -344,13 +347,12 @@ button {
   color: var(--amber);
 }
 .hero h1 {
-  font-size: clamp(2.2rem, 4.4vw, 3.9rem);
+  font-size: clamp(2rem, 3.6vw, 3.3rem);
   font-weight: 800;
   color: var(--navy);
   letter-spacing: -0.03em;
 }
 .hero h1 em {
-  position: relative;
   font-style: normal;
   background: linear-gradient(90deg, #2563eb, #0ea5e9);
   -webkit-background-clip: text;
@@ -358,23 +360,21 @@ button {
   color: transparent;
 }
 .lead {
-  margin: 20px auto 0;
-  font-size: clamp(1.02rem, 1.5vw, 1.2rem);
+  margin-top: 16px;
+  font-size: 1.05rem;
   color: var(--muted);
-  max-width: 720px;
+  max-width: 540px;
 }
 .hero__cta {
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;
-  gap: 14px;
+  gap: 12px;
   margin-top: 24px;
 }
 .btn--outline {
   background: #fff;
   color: var(--navy);
   border-color: #cfdcf3;
-  box-shadow: 0 8px 20px -14px rgb(15 37 87 / 0.5);
 }
 .btn--outline:hover {
   border-color: var(--blue);
@@ -384,21 +384,16 @@ button {
 .hero__points {
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;
-  gap: 10px 14px;
-  margin-top: 22px;
+  gap: 8px 22px;
+  margin-top: 20px;
 }
 .hero__points li {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 7px;
   font-size: 0.9rem;
   font-weight: 500;
   color: #334155;
-  background: rgb(255 255 255 / 0.8);
-  border: 1px solid #dbe6fa;
-  padding: 7px 14px;
-  border-radius: 999px;
 }
 .hero__points svg {
   color: var(--green);
@@ -408,22 +403,25 @@ button {
 }
 .hero__stage {
   position: relative;
-  margin-top: 28px;
+  margin-right: -2%;
 }
+/* The artwork has no frame: its edges dissolve into the hero background. */
 .hero__art {
   margin: 0;
-  border-radius: 28px;
-  overflow: hidden;
-  background: #dbeafe;
-  border: 1px solid rgb(255 255 255 / 0.9);
-  box-shadow:
-    0 50px 90px -40px rgb(15 37 87 / 0.55),
-    0 0 0 1px rgb(37 99 235 / 0.1);
 }
 .hero__art img {
   width: 100%;
   height: auto;
   display: block;
+  /* feather only the outer 5-8%: the whole picture stays visible */
+  -webkit-mask-image:
+    linear-gradient(to right, transparent, #000 5%, #000 95%, transparent),
+    linear-gradient(to bottom, transparent, #000 7%, #000 93%, transparent);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    linear-gradient(to right, transparent, #000 5%, #000 95%, transparent),
+    linear-gradient(to bottom, transparent, #000 7%, #000 93%, transparent);
+  mask-composite: intersect;
 }
 
 /* floating cards */
@@ -450,12 +448,12 @@ button {
   font-size: 0.76rem;
 }
 .float--a {
-  left: 3%;
-  top: 11%;
+  left: 2%;
+  top: 10%;
 }
 .float--b {
-  right: 3%;
-  top: 40%;
+  right: 0;
+  top: 44%;
   animation-delay: -2.4s;
 }
 .float__ico {
@@ -1811,13 +1809,26 @@ button {
 
 /* ---------- responsive ---------- */
 @media (max-width: 1040px) {
+  .hero__grid,
   .mobile-card,
   .contact__grid,
   .pane {
     grid-template-columns: 1fr;
   }
   .hero {
-    padding-top: 100px;
+    padding-top: 92px;
+  }
+  .hero__copy {
+    max-width: 720px;
+    margin-inline: auto;
+    text-align: center;
+  }
+  .lead {
+    margin-inline: auto;
+  }
+  .hero__cta,
+  .hero__points {
+    justify-content: center;
   }
   .cards {
     grid-template-columns: repeat(2, 1fr);
@@ -1944,11 +1955,8 @@ button {
   .float {
     display: none;
   }
-  .hero__art {
-    border-radius: 18px;
-  }
   .hero__stage {
-    margin-top: 26px;
+    margin: 8px -12px 0;
   }
   .mfeat {
     grid-template-columns: 1fr;
