@@ -15,6 +15,7 @@
       content="Butun avtoparkingizni bitta ekranda boshqaring: jonli GPS, buyurtmalar, moliya va PDF hisobotlar."
     />
     <meta property="og:image" content="assets/og-image.png" />
+    <link rel="preload" as="image" href="assets/hero.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="theme-color" content="#0a1a3f" />
     <link rel="icon" type="image/png" href="assets/logo.png" />
@@ -63,76 +64,40 @@
     <main id="top">
       <!-- ============ HERO ============ -->
       <section class="hero">
-        <div class="hero__bg" aria-hidden="true"></div>
-        <div class="container hero__grid">
+        <div class="hero__bg" aria-hidden="true">
+          <span class="hero__orb hero__orb--1" data-parallax="0.12"></span>
+          <span class="hero__orb hero__orb--2" data-parallax="-0.1"></span>
+        </div>
+
+        <div class="container">
           <div class="hero__copy">
-            <span class="badge" data-i18n="hero.badge">Transport boshqaruv tizimi</span>
-            <h1 data-i18n="hero.title">Butun avtoparkingizni <em>bitta ekranda</em> boshqaring</h1>
-            <p class="lead" data-i18n="hero.lead">
+            <span class="badge" data-aos="fade-down"><i data-lucide="sparkles"></i><span data-i18n="hero.badge">Transport boshqaruv tizimi</span></span>
+            <h1 data-aos="fade-up" data-i18n="hero.title">Butun avtoparkingizni <em>bitta ekranda</em> boshqaring</h1>
+            <p class="lead" data-aos="fade-up" data-aos-delay="80" data-i18n="hero.lead">
               CargoTMS — haydovchilar, avtomobillar, yetkazib berishlar va moliyani real vaqtda kuzatish hamda
               hisobot olish uchun yagona platforma.
             </p>
-            <div class="hero__cta">
+            <div class="hero__cta" data-aos="fade-up" data-aos-delay="160">
               <a href="#contact" class="btn btn--primary btn--lg" data-i18n="hero.cta1">Bepul demo so‘rash</a>
-              <a href="#features" class="btn btn--ghost btn--lg" data-i18n="hero.cta2">Imkoniyatlarni ko‘rish</a>
+              <a href="#features" class="btn btn--outline btn--lg" data-i18n="hero.cta2">Imkoniyatlarni ko‘rish</a>
             </div>
-            <ul class="hero__points">
+            <ul class="hero__points" data-aos="fade-up" data-aos-delay="220">
               <li><i data-lucide="check-circle-2"></i><span data-i18n="hero.p1">Jonli GPS monitoring</span></li>
               <li><i data-lucide="check-circle-2"></i><span data-i18n="hero.p2">PDF hisobotlar</span></li>
               <li><i data-lucide="check-circle-2"></i><span data-i18n="hero.p3">O‘zbek, rus, ingliz tillari</span></li>
             </ul>
           </div>
 
-          <div class="hero__visual" data-aos="fade-left" data-aos-delay="150">
-            <!-- Dashboard mockup -->
-            <div class="win win--hero">
-              <div class="win__bar"><i></i><i></i><i></i><span>cargotms / dashboard</span></div>
-              <div class="win__body">
-                <aside class="side">
-                  <div class="side__logo"><img src="assets/logo.png" alt="" /></div>
-                  <span class="side__i is-on"><i data-lucide="layout-grid"></i></span>
-                  <span class="side__i"><i data-lucide="map-pin"></i></span>
-                  <span class="side__i"><i data-lucide="users"></i></span>
-                  <span class="side__i"><i data-lucide="truck"></i></span>
-                  <span class="side__i"><i data-lucide="package"></i></span>
-                  <span class="side__i"><i data-lucide="wallet"></i></span>
-                </aside>
-                <div class="dash">
-                  <div class="kpis">
-                    <div class="kpi"><small data-i18n="m.active">Faol yetkazishlar</small><b>12</b><em class="up">+3</em></div>
-                    <div class="kpi"><small data-i18n="m.online">Onlayn haydovchi</small><b>18<s>/24</s></b><em class="up">75%</em></div>
-                    <div class="kpi"><small data-i18n="m.income">Bugungi daromad</small><b>4 850 000</b><em class="up">+12%</em></div>
-                  </div>
-                  <div class="panel">
-                    <div class="panel__head"><b data-i18n="m.week">Haftalik yetkazishlar</b><small>7d</small></div>
-                    <svg class="bars" viewBox="0 0 280 92" aria-hidden="true">
-                      <defs>
-                        <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1">
-                          <stop offset="0" stop-color="#3b82f6" />
-                          <stop offset="1" stop-color="#2563eb" stop-opacity=".55" />
-                        </linearGradient>
-                      </defs>
-                      <g fill="url(#g1)">
-                        <rect x="6" y="46" width="28" height="46" rx="6" />
-                        <rect x="46" y="30" width="28" height="62" rx="6" />
-                        <rect x="86" y="52" width="28" height="40" rx="6" />
-                        <rect x="126" y="18" width="28" height="74" rx="6" />
-                        <rect x="166" y="38" width="28" height="54" rx="6" />
-                        <rect x="206" y="10" width="28" height="82" rx="6" />
-                        <rect x="246" y="34" width="28" height="58" rx="6" />
-                      </g>
-                    </svg>
-                  </div>
-                  <div class="rows">
-                    <div class="row"><span class="dot dot--blue"></span><b>Jasur K.</b><small>90A 123 BC</small><span class="pill pill--blue" data-i18n="s.road">Yo‘lda</span></div>
-                    <div class="row"><span class="dot dot--green"></span><b>Aziz R.</b><small>90B 456 DE</small><span class="pill pill--green" data-i18n="s.free">Bo‘sh</span></div>
-                    <div class="row"><span class="dot dot--amber"></span><b>Bobur T.</b><small>90C 789 FG</small><span class="pill pill--amber" data-i18n="s.back">Qaytmoqda</span></div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <!-- floating cards -->
+          <div class="hero__stage" data-aos="fade-up" data-aos-delay="120">
+            <figure class="hero__art">
+              <img
+                src="assets/hero.jpg"
+                width="1672"
+                height="941"
+                alt="CargoTMS: boshqaruv paneli, haydovchi ilovasi va turli transport vositalari"
+                fetchpriority="high"
+              />
+            </figure>
             <div class="float float--a" data-parallax="-0.06">
               <span class="float__ico float__ico--blue"><i data-lucide="navigation"></i></span>
               <div><b data-i18n="f.live">Jonli kuzatuv</b><small data-i18n="f.live2">Har 5 soniyada yangilanadi</small></div>
