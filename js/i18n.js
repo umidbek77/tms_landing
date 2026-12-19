@@ -9,7 +9,7 @@ window.I18N = {
     'nav.cta': 'Оставить заявку',
 
     'hero.badge': 'Система управления транспортом',
-    'hero.title': 'Управляйте всем автопарком <em>с одного экрана</em>',
+    'hero.title': 'Весь автопарк —<br /><em>на одном экране</em>',
     'hero.lead':
       'CargoTMS — единая платформа для наблюдения за водителями, автомобилями, доставками и финансами в реальном времени и получения отчётов.',
     'hero.cta1': 'Запросить бесплатное демо',
@@ -182,7 +182,7 @@ window.I18N = {
     'nav.cta': 'Request a demo',
 
     'hero.badge': 'Transport management system',
-    'hero.title': 'Run your entire fleet <em>from one screen</em>',
+    'hero.title': 'Your whole fleet —<br /><em>on one screen</em>',
     'hero.lead':
       'CargoTMS is a single platform to track drivers, vehicles, deliveries and finances in real time, and to get reports.',
     'hero.cta1': 'Request a free demo',
