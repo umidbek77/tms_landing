@@ -1410,6 +1410,15 @@ button {
 /* ---------- mobile ---------- */
 #mobile.section {
   padding: 0;
+  overflow-x: clip;
+}
+#mobile .mobile-card {
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  border-radius: 0;
+  border-left: 0;
+  border-right: 0;
+  padding-inline: max(24px, calc((100vw - min(1680px, 100vw - clamp(40px, 7vw, 140px))) / 2));
 }
 .mobile-card {
   position: relative;
