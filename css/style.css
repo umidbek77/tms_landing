@@ -79,11 +79,11 @@ button {
 }
 
 .container {
-  width: min(1800px, 100% - clamp(32px, 4.5vw, 88px));
+  width: min(1680px, 100% - clamp(40px, 7vw, 140px));
   margin-inline: auto;
 }
 .container--narrow {
-  width: min(920px, 100% - clamp(32px, 5vw, 96px));
+  width: min(920px, 100% - clamp(40px, 7vw, 140px));
 }
 
 /* ---------- buttons ---------- */
