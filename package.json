@@ -1,0 +1,11 @@
+{
+  "name": "tms-landing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CargoTMS marketing landing page with a Telegram lead form",
+  "scripts": {
+    "dev": "node dev-server.js",
+    "test:lead": "node test/lead.test.js"
+  },
+  "engines": { "node": ">=18" }
+}

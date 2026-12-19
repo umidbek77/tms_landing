@@ -1,0 +1,557 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CargoTMS — Transport boshqaruv tizimi | Avtoparkni real vaqtda boshqaring</title>
+    <meta
+      name="description"
+      content="CargoTMS: haydovchilar, avtomobillar, yetkazib berishlar va moliyani bitta panelda boshqaring. Real vaqt GPS monitoring, marshrut xaritasi, PDF hisobotlar, uz/ru/en."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="CargoTMS — Transport boshqaruv tizimi" />
+    <meta
+      property="og:description"
+      content="Butun avtoparkingizni bitta ekranda boshqaring: jonli GPS, buyurtmalar, moliya va PDF hisobotlar."
+    />
+    <meta property="og:image" content="assets/og-image.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#0a1a3f" />
+    <link rel="icon" type="image/png" href="assets/logo.png" />
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <!-- ============ HEADER ============ -->
+    <header class="header" id="header">
+      <div class="container header__inner">
+        <a href="#top" class="brand" aria-label="CargoTMS">
+          <img src="assets/logo.png" alt="" width="36" height="36" />
+          <span>Cargo<b>TMS</b></span>
+        </a>
+
+        <nav class="nav" id="nav" aria-label="Asosiy menyu">
+          <a href="#features" data-i18n="nav.features">Imkoniyatlar</a>
+          <a href="#showcase" data-i18n="nav.showcase">Ko‘rinish</a>
+          <a href="#mobile" data-i18n="nav.mobile">Mobil ilova</a>
+          <a href="#faq" data-i18n="nav.faq">Savollar</a>
+        </nav>
+
+        <div class="header__actions">
+          <div class="lang" role="group" aria-label="Til">
+            <button type="button" data-lang="uz" class="is-active">UZ</button>
+            <button type="button" data-lang="ru">RU</button>
+            <button type="button" data-lang="en">EN</button>
+          </div>
+          <a href="#contact" class="btn btn--primary btn--sm header__cta" data-i18n="nav.cta">Ariza qoldirish</a>
+          <button class="burger" id="burger" type="button" aria-label="Menyu" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- ============ HERO ============ -->
+      <section class="hero">
+        <div class="hero__bg" aria-hidden="true"></div>
+        <div class="container hero__grid">
+          <div class="hero__copy">
+            <span class="badge" data-i18n="hero.badge">Transport boshqaruv tizimi</span>
+            <h1 data-i18n="hero.title">Butun avtoparkingizni <em>bitta ekranda</em> boshqaring</h1>
+            <p class="lead" data-i18n="hero.lead">
+              CargoTMS — haydovchilar, avtomobillar, yetkazib berishlar va moliyani real vaqtda kuzatish hamda
+              hisobot olish uchun yagona platforma.
+            </p>
+            <div class="hero__cta">
+              <a href="#contact" class="btn btn--primary btn--lg" data-i18n="hero.cta1">Bepul demo so‘rash</a>
+              <a href="#features" class="btn btn--ghost btn--lg" data-i18n="hero.cta2">Imkoniyatlarni ko‘rish</a>
+            </div>
+            <ul class="hero__points">
+              <li><i data-lucide="check-circle-2"></i><span data-i18n="hero.p1">Jonli GPS monitoring</span></li>
+              <li><i data-lucide="check-circle-2"></i><span data-i18n="hero.p2">PDF hisobotlar</span></li>
+              <li><i data-lucide="check-circle-2"></i><span data-i18n="hero.p3">O‘zbek, rus, ingliz tillari</span></li>
+            </ul>
+          </div>
+
+          <div class="hero__visual" data-aos="fade-left" data-aos-delay="150">
+            <!-- Dashboard mockup -->
+            <div class="win win--hero">
+              <div class="win__bar"><i></i><i></i><i></i><span>cargotms / dashboard</span></div>
+              <div class="win__body">
+                <aside class="side">
+                  <div class="side__logo"><img src="assets/logo.png" alt="" /></div>
+                  <span class="side__i is-on"><i data-lucide="layout-grid"></i></span>
+                  <span class="side__i"><i data-lucide="map-pin"></i></span>
+                  <span class="side__i"><i data-lucide="users"></i></span>
+                  <span class="side__i"><i data-lucide="truck"></i></span>
+                  <span class="side__i"><i data-lucide="package"></i></span>
+                  <span class="side__i"><i data-lucide="wallet"></i></span>
+                </aside>
+                <div class="dash">
+                  <div class="kpis">
+                    <div class="kpi"><small data-i18n="m.active">Faol yetkazishlar</small><b>12</b><em class="up">+3</em></div>
+                    <div class="kpi"><small data-i18n="m.online">Onlayn haydovchi</small><b>18<s>/24</s></b><em class="up">75%</em></div>
+                    <div class="kpi"><small data-i18n="m.income">Bugungi daromad</small><b>4 850 000</b><em class="up">+12%</em></div>
+                  </div>
+                  <div class="panel">
+                    <div class="panel__head"><b data-i18n="m.week">Haftalik yetkazishlar</b><small>7d</small></div>
+                    <svg class="bars" viewBox="0 0 280 92" aria-hidden="true">
+                      <defs>
+                        <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1">
+                          <stop offset="0" stop-color="#3b82f6" />
+                          <stop offset="1" stop-color="#2563eb" stop-opacity=".55" />
+                        </linearGradient>
+                      </defs>
+                      <g fill="url(#g1)">
+                        <rect x="6" y="46" width="28" height="46" rx="6" />
+                        <rect x="46" y="30" width="28" height="62" rx="6" />
+                        <rect x="86" y="52" width="28" height="40" rx="6" />
+                        <rect x="126" y="18" width="28" height="74" rx="6" />
+                        <rect x="166" y="38" width="28" height="54" rx="6" />
+                        <rect x="206" y="10" width="28" height="82" rx="6" />
+                        <rect x="246" y="34" width="28" height="58" rx="6" />
+                      </g>
+                    </svg>
+                  </div>
+                  <div class="rows">
+                    <div class="row"><span class="dot dot--blue"></span><b>Jasur K.</b><small>90A 123 BC</small><span class="pill pill--blue" data-i18n="s.road">Yo‘lda</span></div>
+                    <div class="row"><span class="dot dot--green"></span><b>Aziz R.</b><small>90B 456 DE</small><span class="pill pill--green" data-i18n="s.free">Bo‘sh</span></div>
+                    <div class="row"><span class="dot dot--amber"></span><b>Bobur T.</b><small>90C 789 FG</small><span class="pill pill--amber" data-i18n="s.back">Qaytmoqda</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- floating cards -->
+            <div class="float float--a">
+              <span class="float__ico float__ico--blue"><i data-lucide="navigation"></i></span>
+              <div><b data-i18n="f.live">Jonli kuzatuv</b><small data-i18n="f.live2">Har 5 soniyada yangilanadi</small></div>
+            </div>
+            <div class="float float--b">
+              <span class="float__ico float__ico--green"><i data-lucide="file-down"></i></span>
+              <div><b data-i18n="f.pdf">PDF hisobot</b><small data-i18n="f.pdf2">Bir bosishda tayyor</small></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ FACTS ============ -->
+      <section class="facts">
+        <div class="container facts__grid">
+          <div class="fact" data-aos="fade-up"><b>5 s</b><span data-i18n="facts.1">GPS holati yangilanishi</span></div>
+          <div class="fact" data-aos="fade-up" data-aos-delay="80"><b>3</b><span data-i18n="facts.2">Til: UZ · RU · EN</span></div>
+          <div class="fact" data-aos="fade-up" data-aos-delay="160"><b>3</b><span data-i18n="facts.3">Rol: admin, menejer, haydovchi</span></div>
+          <div class="fact" data-aos="fade-up" data-aos-delay="240"><b>PDF</b><span data-i18n="facts.4">Hisobotni bir bosishda yuklab olish</span></div>
+        </div>
+      </section>
+
+      <!-- ============ PROBLEM → SOLUTION ============ -->
+      <section class="section">
+        <div class="container">
+          <div class="head" data-aos="fade-up">
+            <span class="eyebrow" data-i18n="pr.eyebrow">Tanish holatmi?</span>
+            <h2 data-i18n="pr.title">Qog‘oz, Excel va telefon qo‘ng‘iroqlaridan voz keching</h2>
+            <p data-i18n="pr.lead">
+              Haydovchi qayerda, buyurtma qaysi bosqichda, kunlik tushum qancha — bu savollarga javob topish endi bir
+              necha soniya.
+            </p>
+          </div>
+          <div class="pairs">
+            <article class="pair" data-aos="fade-up">
+              <div class="pair__bad"><i data-lucide="phone-call"></i><span data-i18n="pr.b1">“Qayerdasiz?” deb haydovchilarga qayta-qayta qo‘ng‘iroq</span></div>
+              <i class="pair__arrow" data-lucide="arrow-down"></i>
+              <div class="pair__good"><i data-lucide="map-pinned"></i><span data-i18n="pr.g1">Har bir avtomobil xaritada jonli ko‘rinadi</span></div>
+            </article>
+            <article class="pair" data-aos="fade-up" data-aos-delay="100">
+              <div class="pair__bad"><i data-lucide="file-spreadsheet"></i><span data-i18n="pr.b2">Excel jadvallari, adashgan yozuvlar va qo‘lda hisoblash</span></div>
+              <i class="pair__arrow" data-lucide="arrow-down"></i>
+              <div class="pair__good"><i data-lucide="bar-chart-3"></i><span data-i18n="pr.g2">Narx, masofa va daromad avtomatik hisoblanadi</span></div>
+            </article>
+            <article class="pair" data-aos="fade-up" data-aos-delay="200">
+              <div class="pair__bad"><i data-lucide="help-circle"></i><span data-i18n="pr.b3">Hisobot kerak bo‘lganda kunlab ma’lumot yig‘ish</span></div>
+              <i class="pair__arrow" data-lucide="arrow-down"></i>
+              <div class="pair__good"><i data-lucide="file-check-2"></i><span data-i18n="pr.g3">Istalgan davr uchun tayyor PDF hisobot</span></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ FEATURES ============ -->
+      <section class="section section--tint" id="features">
+        <div class="container">
+          <div class="head" data-aos="fade-up">
+            <span class="eyebrow" data-i18n="ft.eyebrow">Imkoniyatlar</span>
+            <h2 data-i18n="ft.title">Transport biznesi uchun kerak bo‘lgan hamma narsa</h2>
+          </div>
+          <div class="cards">
+            <article class="card" data-aos="fade-up">
+              <span class="ico ico--blue"><i data-lucide="radar"></i></span>
+              <h3 data-i18n="ft.1t">Jonli monitoring</h3>
+              <p data-i18n="ft.1d">Avtomobillar xaritada real vaqtda: yo‘lda, bo‘sh, tanaffusda yoki aloqasiz. GPS uzilsa, darhol ko‘rasiz.</p>
+            </article>
+            <article class="card" data-aos="fade-up" data-aos-delay="60">
+              <span class="ico ico--violet"><i data-lucide="route"></i></span>
+              <h3 data-i18n="ft.2t">Buyurtma va marshrut xaritasi</h3>
+              <p data-i18n="ft.2d">Har bir buyurtma uchun reja qilingan marshrut va haydovchi bosib o‘tgan haqiqiy yo‘l bitta xaritada.</p>
+            </article>
+            <article class="card" data-aos="fade-up" data-aos-delay="120">
+              <span class="ico ico--green"><i data-lucide="users-round"></i></span>
+              <h3 data-i18n="ft.3t">Haydovchilar boshqaruvi</h3>
+              <p data-i18n="ft.3d">Profil, avtomobil biriktirish va ajratish, faollashtirish yoki bloklash — hammasi bir joyda.</p>
+            </article>
+            <article class="card" data-aos="fade-up">
+              <span class="ico ico--amber"><i data-lucide="truck"></i></span>
+              <h3 data-i18n="ft.4t">Avtomobillar va tariflar</h3>
+              <p data-i18n="ft.4d">Har bir avtomobil uchun 1 km narxi. Tarif o‘zgarsa, o‘tgan buyurtmalar narxi o‘zgarmaydi.</p>
+            </article>
+            <article class="card" data-aos="fade-up" data-aos-delay="60">
+              <span class="ico ico--rose"><i data-lucide="wallet-cards"></i></span>
+              <h3 data-i18n="ft.5t">Kirim-chiqim va kassa</h3>
+              <p data-i18n="ft.5d">Daromad, xarajatlar va haydovchilarning kassa topshirishi — tasdiqlash jarayoni bilan.</p>
+            </article>
+            <article class="card" data-aos="fade-up" data-aos-delay="120">
+              <span class="ico ico--sky"><i data-lucide="file-bar-chart-2"></i></span>
+              <h3 data-i18n="ft.6t">Hisobotlar va PDF</h3>
+              <p data-i18n="ft.6d">Umumiy, haydovchi va buyurtmalar hisoboti. Davrni tanlang — chiroyli PDF tayyor.</p>
+            </article>
+            <article class="card" data-aos="fade-up">
+              <span class="ico ico--indigo"><i data-lucide="shield-check"></i></span>
+              <h3 data-i18n="ft.7t">Rollar va ruxsatlar</h3>
+              <p data-i18n="ft.7d">Administrator va menejer uchun alohida huquqlar. Har bir so‘rov server tomonida tekshiriladi.</p>
+            </article>
+            <article class="card" data-aos="fade-up" data-aos-delay="60">
+              <span class="ico ico--teal"><i data-lucide="bell-ring"></i></span>
+              <h3 data-i18n="ft.8t">Bildirishnomalar</h3>
+              <p data-i18n="ft.8d">Muhim voqealar haqida panelda darhol xabar: GPS yo‘qolishi, yangi buyurtma va boshqalar.</p>
+            </article>
+            <article class="card" data-aos="fade-up" data-aos-delay="120">
+              <span class="ico ico--slate"><i data-lucide="languages"></i></span>
+              <h3 data-i18n="ft.9t">3 til, yorug‘ va qorong‘i rejim</h3>
+              <p data-i18n="ft.9d">Panel o‘zbek, rus va ingliz tillarida. Ko‘zingizga qulay mavzuni tanlang.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ SHOWCASE ============ -->
+      <section class="section" id="showcase">
+        <div class="container">
+          <div class="head" data-aos="fade-up">
+            <span class="eyebrow" data-i18n="sc.eyebrow">Ichkarida nima bor</span>
+            <h2 data-i18n="sc.title">Sodda, tez va tushunarli panel</h2>
+          </div>
+
+          <div class="tabs" role="tablist" data-aos="fade-up">
+            <button class="tab is-active" role="tab" data-tab="t1" data-i18n="sc.t1">Dashboard</button>
+            <button class="tab" role="tab" data-tab="t2" data-i18n="sc.t2">Monitoring</button>
+            <button class="tab" role="tab" data-tab="t3" data-i18n="sc.t3">Buyurtmalar</button>
+            <button class="tab" role="tab" data-tab="t4" data-i18n="sc.t4">Hisobotlar</button>
+          </div>
+
+          <!-- T1 -->
+          <div class="pane is-active" id="t1" role="tabpanel">
+            <div class="pane__text">
+              <h3 data-i18n="sc.1h">Kunning umumiy ko‘rinishi bir qarashda</h3>
+              <ul class="ticks">
+                <li data-i18n="sc.1a">Faol yetkazishlar va onlayn haydovchilar soni</li>
+                <li data-i18n="sc.1b">Bugungi va tanlangan davr daromadi</li>
+                <li data-i18n="sc.1c">Haftalik grafik va eng faol haydovchilar</li>
+                <li data-i18n="sc.1d">Davrni tanlash: bugun, hafta, oy, yil yoki o‘z oraliq</li>
+              </ul>
+            </div>
+            <div class="win">
+              <div class="win__bar"><i></i><i></i><i></i><span>dashboard</span></div>
+              <div class="dash dash--wide">
+                <div class="kpis kpis--4">
+                  <div class="kpi"><small data-i18n="m.active">Faol yetkazishlar</small><b>12</b></div>
+                  <div class="kpi"><small data-i18n="m.online">Onlayn haydovchi</small><b>18<s>/24</s></b></div>
+                  <div class="kpi"><small data-i18n="m.income">Bugungi daromad</small><b>4.85M</b></div>
+                  <div class="kpi"><small data-i18n="m.cars">Avtomobillar</small><b>24</b></div>
+                </div>
+                <div class="panel">
+                  <div class="panel__head"><b data-i18n="m.income2">Daromad dinamikasi</b><small>30d</small></div>
+                  <svg class="line" viewBox="0 0 520 130" preserveAspectRatio="none" aria-hidden="true">
+                    <defs>
+                      <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0" stop-color="#2563eb" stop-opacity=".35" />
+                        <stop offset="1" stop-color="#2563eb" stop-opacity="0" />
+                      </linearGradient>
+                    </defs>
+                    <path d="M0 100 C40 90 60 60 100 70 S170 110 210 80 S280 30 330 50 S410 95 450 55 S500 20 520 28 V130 H0Z" fill="url(#g2)" />
+                    <path d="M0 100 C40 90 60 60 100 70 S170 110 210 80 S280 30 330 50 S410 95 450 55 S500 20 520 28" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round" />
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- T2 -->
+          <div class="pane" id="t2" role="tabpanel">
+            <div class="pane__text">
+              <h3 data-i18n="sc.2h">Har bir avtomobil xaritada jonli</h3>
+              <ul class="ticks">
+                <li data-i18n="sc.2a">Holat ranglari: bo‘sh, yetkazmoqda, qaytmoqda, tanaffus, aloqa yo‘q</li>
+                <li data-i18n="sc.2b">Avtomobilni bosing — haydovchi, raqam va yo‘l ma’lumoti</li>
+                <li data-i18n="sc.2c">Haydovchi bosib o‘tgan yo‘l chiziq bilan ko‘rsatiladi</li>
+                <li data-i18n="sc.2d">Holat bo‘yicha filtr va qidiruv</li>
+              </ul>
+            </div>
+            <div class="win">
+              <div class="win__bar"><i></i><i></i><i></i><span>monitoring</span></div>
+              <div class="mon">
+                <svg class="map" viewBox="0 0 520 320" aria-hidden="true">
+                  <rect width="520" height="320" fill="#eaf0f7" />
+                  <path d="M-10 230 C110 200 170 262 280 220 S440 150 540 180" fill="none" stroke="#bcd7f3" stroke-width="26" stroke-linecap="round" />
+                  <g stroke="#fff" stroke-width="9" fill="none" stroke-linecap="round">
+                    <path d="M0 80 H520" /><path d="M0 150 H520" /><path d="M110 0 V320" /><path d="M300 0 V320" /><path d="M430 0 V320" /><path d="M0 280 L520 70" />
+                  </g>
+                  <g fill="#dbe5f1"><rect x="130" y="95" width="60" height="40" rx="6" /><rect x="320" y="95" width="90" height="40" rx="6" /><rect x="320" y="172" width="90" height="46" rx="6" /><rect x="20" y="165" width="70" height="50" rx="6" /></g>
+                  <path id="route" d="M70 270 L110 150 L300 150 L300 80 L430 80" fill="none" stroke="#2563eb" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 0" />
+                  <circle r="9" fill="#fff" stroke="#2563eb" stroke-width="3"><animateMotion dur="9s" repeatCount="indefinite" path="M70 270 L110 150 L300 150 L300 80 L430 80" /></circle>
+                  <g><circle cx="70" cy="270" r="11" fill="#10b981" stroke="#fff" stroke-width="3" /><circle cx="430" cy="80" r="11" fill="#ef4444" stroke="#fff" stroke-width="3" /></g>
+                  <g><circle cx="190" cy="150" r="14" fill="#f59e0b" stroke="#fff" stroke-width="3" /><circle cx="395" cy="198" r="14" fill="#10b981" stroke="#fff" stroke-width="3" /><circle cx="205" cy="48" r="14" fill="#94a3b8" stroke="#fff" stroke-width="3" /></g>
+                </svg>
+                <aside class="mon__list">
+                  <div class="mon__item"><span class="dot dot--blue"></span><div><b>Jasur K.</b><small>90A 123 BC</small></div><span class="pill pill--blue" data-i18n="s.road">Yo‘lda</span></div>
+                  <div class="mon__item"><span class="dot dot--amber"></span><div><b>Bobur T.</b><small>90C 789 FG</small></div><span class="pill pill--amber" data-i18n="s.back">Qaytmoqda</span></div>
+                  <div class="mon__item"><span class="dot dot--green"></span><div><b>Aziz R.</b><small>90B 456 DE</small></div><span class="pill pill--green" data-i18n="s.free">Bo‘sh</span></div>
+                  <div class="mon__item"><span class="dot dot--gray"></span><div><b>Sardor M.</b><small>90D 321 HJ</small></div><span class="pill pill--gray" data-i18n="s.off">Aloqasiz</span></div>
+                </aside>
+              </div>
+            </div>
+          </div>
+
+          <!-- T3 -->
+          <div class="pane" id="t3" role="tabpanel">
+            <div class="pane__text">
+              <h3 data-i18n="sc.3h">Buyurtmalar — filtr, qidiruv va marshrut</h3>
+              <ul class="ticks">
+                <li data-i18n="sc.3a">Holat, avtomobil, haydovchi, davr va narx bo‘yicha filtr</li>
+                <li data-i18n="sc.3b">Buyurtma sahifasida marshrut va bosib o‘tilgan yo‘l xaritasi</li>
+                <li data-i18n="sc.3c">Boshlanish, yetkazish va yakunlash vaqtlari</li>
+                <li data-i18n="sc.3d">Narx va masofa avtomatik hisoblanadi</li>
+              </ul>
+            </div>
+            <div class="win">
+              <div class="win__bar"><i></i><i></i><i></i><span>deliveries</span></div>
+              <div class="tbl">
+                <div class="chips"><span class="chip is-on" data-i18n="f.all">Hammasi</span><span class="chip" data-i18n="s.road">Yo‘lda</span><span class="chip" data-i18n="s.done">Yakunlandi</span></div>
+                <div class="tr tr--h"><span>№</span><span data-i18n="t.date">Sana</span><span data-i18n="t.driver">Haydovchi</span><span data-i18n="t.dist">Masofa</span><span data-i18n="t.price">Narx</span><span data-i18n="t.status">Holat</span></div>
+                <div class="tr"><span>1</span><span>19.12 14:20</span><span>Jasur K.</span><span>5.7 km</span><span>114 000</span><span class="pill pill--blue" data-i18n="s.road">Yo‘lda</span></div>
+                <div class="tr"><span>2</span><span>19.12 11:05</span><span>Aziz R.</span><span>3.9 km</span><span>156 000</span><span class="pill pill--green" data-i18n="s.done">Yakunlandi</span></div>
+                <div class="tr"><span>3</span><span>18.12 18:40</span><span>Bobur T.</span><span>8.3 km</span><span>41 500</span><span class="pill pill--green" data-i18n="s.done">Yakunlandi</span></div>
+                <div class="tr"><span>4</span><span>18.12 09:12</span><span>Sardor M.</span><span>2.1 km</span><span>42 000</span><span class="pill pill--green" data-i18n="s.done">Yakunlandi</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- T4 -->
+          <div class="pane" id="t4" role="tabpanel">
+            <div class="pane__text">
+              <h3 data-i18n="sc.4h">Hisobot — bir bosishda PDF</h3>
+              <ul class="ticks">
+                <li data-i18n="sc.4a">Umumiy, haydovchi va buyurtmalar hisobotlari</li>
+                <li data-i18n="sc.4b">Istalgan davr: bugundan o‘z oralig‘ingizgacha</li>
+                <li data-i18n="sc.4c">Yuklab oling yoki darhol ko‘rib chiqing</li>
+                <li data-i18n="sc.4d">Lotin va kirill harflari to‘g‘ri chiqadi</li>
+              </ul>
+            </div>
+            <div class="win">
+              <div class="win__bar"><i></i><i></i><i></i><span>reports</span></div>
+              <div class="rep">
+                <div class="rep__top">
+                  <div><b data-i18n="r.title">Umumiy hisobot</b><small>01.12.2026 — 19.12.2026</small></div>
+                  <span class="btn btn--primary btn--sm"><i data-lucide="download"></i><span data-i18n="r.btn">PDF yuklab olish</span></span>
+                </div>
+                <div class="kpis kpis--4">
+                  <div class="kpi"><small data-i18n="m.income">Daromad</small><b>38.2M</b></div>
+                  <div class="kpi"><small data-i18n="r.exp">Xarajat</small><b>9.4M</b></div>
+                  <div class="kpi"><small data-i18n="r.trips">Buyurtmalar</small><b>412</b></div>
+                  <div class="kpi"><small data-i18n="r.km">Masofa</small><b>3 180 km</b></div>
+                </div>
+                <div class="skeleton"><i></i><i></i><i></i><i></i></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ HOW IT WORKS ============ -->
+      <section class="section section--navy">
+        <div class="container">
+          <div class="head head--light" data-aos="fade-up">
+            <span class="eyebrow" data-i18n="hw.eyebrow">Qanday ishlaydi</span>
+            <h2 data-i18n="hw.title">Boshlash uchun 3 qadam</h2>
+          </div>
+          <ol class="steps">
+            <li class="step" data-aos="fade-up">
+              <span class="step__n">1</span>
+              <h3 data-i18n="hw.1t">Avtopark ma’lumotlarini kiriting</h3>
+              <p data-i18n="hw.1d">Avtomobillar, tariflar va haydovchilarni qo‘shing. Haydovchiga vaqtinchalik parol avtomatik beriladi.</p>
+            </li>
+            <li class="step" data-aos="fade-up" data-aos-delay="100">
+              <span class="step__n">2</span>
+              <h3 data-i18n="hw.2t">Haydovchi ishni boshlaydi</h3>
+              <p data-i18n="hw.2d">Mobil ilovada smena ochiladi, GPS yuboriladi, buyurtmalar bajariladi.</p>
+            </li>
+            <li class="step" data-aos="fade-up" data-aos-delay="200">
+              <span class="step__n">3</span>
+              <h3 data-i18n="hw.3t">Siz kuzatib, hisobot olasiz</h3>
+              <p data-i18n="hw.3d">Panelda hammasi real vaqtda. Davr oxirida esa tayyor PDF hisobot.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ============ MOBILE ============ -->
+      <section class="section" id="mobile">
+        <div class="container mobile">
+          <div class="phone-wrap" data-aos="fade-right">
+            <div class="phone">
+              <div class="phone__notch"></div>
+              <div class="phone__screen">
+                <div class="app__top"><b data-i18n="mb.hello">Salom, Jasur</b><small>90A 123 BC</small></div>
+                <div class="app__shift"><i data-lucide="play-circle"></i><div><b data-i18n="mb.shift">Smena ochiq</b><small>08:30 dan</small></div><span class="pill pill--green" data-i18n="mb.on">Faol</span></div>
+                <svg class="app__map" viewBox="0 0 220 150" aria-hidden="true">
+                  <rect width="220" height="150" fill="#eaf0f7" />
+                  <g stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round"><path d="M0 40 H220" /><path d="M0 100 H220" /><path d="M60 0 V150" /><path d="M150 0 V150" /></g>
+                  <path d="M30 130 L60 100 L150 100 L150 40 L195 40" fill="none" stroke="#2563eb" stroke-width="4" stroke-linecap="round" />
+                  <circle cx="30" cy="130" r="7" fill="#10b981" stroke="#fff" stroke-width="2" /><circle cx="195" cy="40" r="7" fill="#ef4444" stroke="#fff" stroke-width="2" />
+                  <circle r="6" fill="#fff" stroke="#2563eb" stroke-width="3"><animateMotion dur="7s" repeatCount="indefinite" path="M30 130 L60 100 L150 100 L150 40 L195 40" /></circle>
+                </svg>
+                <div class="app__order"><div><small data-i18n="mb.order">Joriy buyurtma</small><b>5.7 km · 114 000</b></div><span class="app__btn" data-i18n="mb.done">Yakunlash</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="mobile__text" data-aos="fade-left">
+            <span class="eyebrow" data-i18n="mb.eyebrow">Haydovchilar uchun</span>
+            <h2 data-i18n="mb.title">Haydovchi ilovasi panel bilan bog‘langan</h2>
+            <p data-i18n="mb.lead">Haydovchi telefonidan ishni boshlaydi — siz esa panelda buning natijasini darhol ko‘rasiz.</p>
+            <ul class="ticks">
+              <li data-i18n="mb.a">Smenani boshlash, tanaffus va yakunlash</li>
+              <li data-i18n="mb.b">Joylashuv avtomatik panelga yuboriladi</li>
+              <li data-i18n="mb.c">Buyurtmani boshlash, yetkazish va qaytish bosqichlari</li>
+              <li data-i18n="mb.d">Profil va avtomobil rasmini o‘zgartirish (siz ruxsat bergan bo‘lsa)</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ FAQ ============ -->
+      <section class="section section--tint" id="faq">
+        <div class="container container--narrow">
+          <div class="head" data-aos="fade-up">
+            <span class="eyebrow" data-i18n="fq.eyebrow">Savol-javob</span>
+            <h2 data-i18n="fq.title">Ko‘p beriladigan savollar</h2>
+          </div>
+          <div class="faq" data-aos="fade-up">
+            <details open>
+              <summary data-i18n="fq.1q">Tizimni ishga tushirish qancha vaqt oladi?</summary>
+              <p data-i18n="fq.1a">Avtomobillar va haydovchilarni kiritgach, panel darhol ishlaydi. Dastlabki sozlashda sizga yordam beramiz.</p>
+            </details>
+            <details>
+              <summary data-i18n="fq.2q">Haydovchilar uchun alohida ilova bormi?</summary>
+              <p data-i18n="fq.2a">Ha. Haydovchi mobil ilova orqali smenani boshlaydi, buyurtmalarni bajaradi va joylashuvini yuboradi.</p>
+            </details>
+            <details>
+              <summary data-i18n="fq.3q">Narxi qancha?</summary>
+              <p data-i18n="fq.3a">Narx avtopark hajmi va kerakli imkoniyatlarga bog‘liq. Ariza qoldiring — sizga mos taklif tayyorlaymiz.</p>
+            </details>
+            <details>
+              <summary data-i18n="fq.4q">Ma’lumotlarim xavfsizmi?</summary>
+              <p data-i18n="fq.4a">Kirish rollar bo‘yicha cheklangan, har bir so‘rov server tomonida tekshiriladi, yuklangan fayllar esa faqat avtorizatsiyadan so‘ng ochiladi.</p>
+            </details>
+            <details>
+              <summary data-i18n="fq.5q">Demo ko‘rish mumkinmi?</summary>
+              <p data-i18n="fq.5a">Albatta. Quyidagi formani to‘ldiring — demo vaqtini kelishib olamiz.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ CONTACT / LEAD FORM ============ -->
+      <section class="section contact" id="contact">
+        <div class="container contact__grid">
+          <div class="contact__copy" data-aos="fade-right">
+            <span class="eyebrow eyebrow--light" data-i18n="ct.eyebrow">Boshlaymizmi?</span>
+            <h2 data-i18n="ct.title">Ariza qoldiring — demo va taklifni biz tayyorlaymiz</h2>
+            <p data-i18n="ct.lead">Formani to‘ldiring. Jamoamiz siz bilan aloqaga chiqib, avtoparkingizga mos yechimni ko‘rsatadi.</p>
+            <ul class="contact__list">
+              <li><i data-lucide="clock-3"></i><span data-i18n="ct.p1">Ish vaqtida tezda javob beramiz</span></li>
+              <li><i data-lucide="presentation"></i><span data-i18n="ct.p2">Bepul demo namoyish</span></li>
+              <li><i data-lucide="send"></i><span data-i18n="ct.p3">Ariza darhol jamoamizga Telegram orqali yetadi</span></li>
+            </ul>
+          </div>
+
+          <form class="form" id="lead-form" novalidate data-aos="fade-left">
+            <div class="field">
+              <label for="f-name" data-i18n="fm.name">Ismingiz</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required minlength="2" maxlength="80" data-i18n-ph="fm.name.ph" placeholder="Masalan, Jasur Karimov" />
+            </div>
+            <div class="field">
+              <label for="f-phone" data-i18n="fm.phone">Telefon raqam</label>
+              <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required placeholder="+998 90 123 45 67" />
+            </div>
+            <div class="field__row">
+              <div class="field">
+                <label for="f-company" data-i18n="fm.company">Kompaniya</label>
+                <input id="f-company" name="company" type="text" maxlength="100" data-i18n-ph="fm.company.ph" placeholder="Kompaniya nomi" />
+              </div>
+              <div class="field">
+                <label for="f-fleet" data-i18n="fm.fleet">Avtomobillar soni</label>
+                <select id="f-fleet" name="fleet">
+                  <option value="1–5">1–5</option>
+                  <option value="6–20">6–20</option>
+                  <option value="21–50">21–50</option>
+                  <option value="50+">50+</option>
+                </select>
+              </div>
+            </div>
+            <div class="field">
+              <label for="f-msg" data-i18n="fm.msg">Izoh (ixtiyoriy)</label>
+              <textarea id="f-msg" name="message" rows="3" maxlength="600" data-i18n-ph="fm.msg.ph" placeholder="Nimalar qiziqtirmoqda?"></textarea>
+            </div>
+            <!-- honeypot: real users never see or fill this -->
+            <div class="hp" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off" /></label></div>
+
+            <label class="consent">
+              <input type="checkbox" name="consent" required />
+              <span data-i18n="fm.consent">Ma’lumotlarimni aloqa uchun qayta ishlashga roziman</span>
+            </label>
+
+            <button type="submit" class="btn btn--primary btn--lg btn--block" id="lead-btn">
+              <span data-i18n="fm.send">Arizani yuborish</span>
+            </button>
+            <p class="form__status" id="lead-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+      <div class="container footer__inner">
+        <a href="#top" class="brand brand--light"><img src="assets/logo.png" alt="" width="32" height="32" /><span>Cargo<b>TMS</b></span></a>
+        <p data-i18n="ft.copy">Transport boshqaruv tizimi — avtoparkni raqamlashtirish uchun.</p>
+        <small>© <span id="year"></span> CargoTMS</small>
+      </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="js/i18n.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
