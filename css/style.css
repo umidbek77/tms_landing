@@ -811,6 +811,7 @@ button {
   padding: 26px;
   display: grid;
   grid-template-columns: auto 1fr;
+  align-content: start;
   align-items: center;
   column-gap: 14px;
   transition:
@@ -823,13 +824,19 @@ button {
   box-shadow: var(--shadow);
   border-color: #c9d9f5;
 }
+.card .ico {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  font-size: 1.2rem;
+}
 .card h3 {
   font-size: 1.15rem;
   margin: 0;
 }
 .card p {
   grid-column: 1 / -1;
-  margin-top: 14px;
+  margin-top: 8px;
   color: var(--muted);
   font-size: 0.96rem;
 }
