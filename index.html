@@ -387,7 +387,7 @@
       </section>
 
       <!-- ============ HOW IT WORKS ============ -->
-      <section class="section section--navy">
+      <section class="section section--navy how">
         <div class="container">
           <div class="head head--light" data-aos="fade-up">
             <span class="eyebrow" data-i18n="hw.eyebrow">Qanday ishlaydi</span>
@@ -395,19 +395,31 @@
           </div>
           <ol class="steps">
             <li class="step" data-aos="fade-up">
-              <span class="step__n">1</span>
+              <div class="step__top">
+                <span class="step__ico"><i data-lucide="database"></i></span>
+                <span class="step__n">01</span>
+              </div>
               <h3 data-i18n="hw.1t">Avtopark ma’lumotlarini kiriting</h3>
               <p data-i18n="hw.1d">Avtomobillar, tariflar va haydovchilarni qo‘shing. Haydovchiga vaqtinchalik parol avtomatik beriladi.</p>
+              <span class="step__tag"><i data-lucide="layout-dashboard"></i><span data-i18n="hw.tag1">Boshqaruv paneli</span></span>
             </li>
             <li class="step" data-aos="fade-up" data-aos-delay="100">
-              <span class="step__n">2</span>
+              <div class="step__top">
+                <span class="step__ico"><i data-lucide="smartphone"></i></span>
+                <span class="step__n">02</span>
+              </div>
               <h3 data-i18n="hw.2t">Haydovchi ishni boshlaydi</h3>
               <p data-i18n="hw.2d">Mobil ilovada smena ochiladi, GPS yuboriladi, buyurtmalar bajariladi.</p>
+              <span class="step__tag"><i data-lucide="smartphone"></i><span data-i18n="hw.tag2">Mobil ilova</span></span>
             </li>
             <li class="step" data-aos="fade-up" data-aos-delay="200">
-              <span class="step__n">3</span>
+              <div class="step__top">
+                <span class="step__ico"><i data-lucide="line-chart"></i></span>
+                <span class="step__n">03</span>
+              </div>
               <h3 data-i18n="hw.3t">Siz kuzatib, hisobot olasiz</h3>
               <p data-i18n="hw.3d">Panelda hammasi real vaqtda. Davr oxirida esa tayyor PDF hisobot.</p>
+              <span class="step__tag"><i data-lucide="file-down"></i><span data-i18n="hw.tag3">PDF hisobot</span></span>
             </li>
           </ol>
         </div>
@@ -415,34 +427,57 @@
 
       <!-- ============ MOBILE ============ -->
       <section class="section" id="mobile">
-        <div class="container mobile">
-          <div class="phone-wrap" data-aos="fade-right">
-            <div class="phone">
-              <div class="phone__notch"></div>
-              <div class="phone__screen">
-                <div class="app__top"><b data-i18n="mb.hello">Salom, Jasur</b><small>90A 123 BC</small></div>
-                <div class="app__shift"><i data-lucide="play-circle"></i><div><b data-i18n="mb.shift">Smena ochiq</b><small>08:30 dan</small></div><span class="pill pill--green" data-i18n="mb.on">Faol</span></div>
-                <svg class="app__map" viewBox="0 0 220 150" aria-hidden="true">
-                  <rect width="220" height="150" fill="#eaf0f7" />
-                  <g stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round"><path d="M0 40 H220" /><path d="M0 100 H220" /><path d="M60 0 V150" /><path d="M150 0 V150" /></g>
-                  <path d="M30 130 L60 100 L150 100 L150 40 L195 40" fill="none" stroke="#2563eb" stroke-width="4" stroke-linecap="round" />
-                  <circle cx="30" cy="130" r="7" fill="#10b981" stroke="#fff" stroke-width="2" /><circle cx="195" cy="40" r="7" fill="#ef4444" stroke="#fff" stroke-width="2" />
-                  <circle r="6" fill="#fff" stroke="#2563eb" stroke-width="3"><animateMotion dur="7s" repeatCount="indefinite" path="M30 130 L60 100 L150 100 L150 40 L195 40" /></circle>
-                </svg>
-                <div class="app__order"><div><small data-i18n="mb.order">Joriy buyurtma</small><b>5.7 km · 114 000</b></div><span class="app__btn" data-i18n="mb.done">Yakunlash</span></div>
+        <div class="container">
+          <div class="mobile-card">
+            <div class="mobile__text" data-aos="fade-right">
+              <span class="eyebrow" data-i18n="mb.eyebrow">Haydovchilar uchun</span>
+              <h2 data-i18n="mb.title">Haydovchi ilovasi panel bilan bog‘langan</h2>
+              <p data-i18n="mb.lead">Haydovchi telefonidan ishni boshlaydi — siz esa panelda buning natijasini darhol ko‘rasiz.</p>
+              <ul class="mfeat">
+                <li><span class="mfeat__ico"><i data-lucide="timer"></i></span><span data-i18n="mb.a">Smenani boshlash, tanaffus va yakunlash</span></li>
+                <li><span class="mfeat__ico"><i data-lucide="satellite-dish"></i></span><span data-i18n="mb.b">Joylashuv avtomatik panelga yuboriladi</span></li>
+                <li><span class="mfeat__ico"><i data-lucide="package-check"></i></span><span data-i18n="mb.c">Buyurtmani boshlash, yetkazish va qaytish bosqichlari</span></li>
+                <li><span class="mfeat__ico"><i data-lucide="image-up"></i></span><span data-i18n="mb.d">Profil va avtomobil rasmini o‘zgartirish (siz ruxsat bergan bo‘lsa)</span></li>
+              </ul>
+              <a href="#contact" class="btn btn--primary btn--lg mobile__cta" data-i18n="hero.cta1">Bepul demo so‘rash</a>
+            </div>
+
+            <div class="mobile__visual" data-aos="fade-left">
+              <div class="phone phone--a">
+                <div class="phone__notch"></div>
+                <div class="phone__screen">
+                  <div class="app__top"><b data-i18n="mb.hello">Salom, Jasur</b><small>90A 123 BC</small></div>
+                  <div class="app__shift"><i data-lucide="play-circle"></i><div><b data-i18n="mb.shift">Smena ochiq</b><small>08:30</small></div><span class="pill pill--green" data-i18n="mb.on">Faol</span></div>
+                  <svg class="app__map" viewBox="0 0 220 150" aria-hidden="true">
+                    <rect width="220" height="150" fill="#eaf0f7" />
+                    <g stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round"><path d="M0 40 H220" /><path d="M0 100 H220" /><path d="M60 0 V150" /><path d="M150 0 V150" /></g>
+                    <path d="M30 130 L60 100 L150 100 L150 40 L195 40" fill="none" stroke="#2563eb" stroke-width="4" stroke-linecap="round" />
+                    <circle cx="30" cy="130" r="7" fill="#10b981" stroke="#fff" stroke-width="2" /><circle cx="195" cy="40" r="7" fill="#ef4444" stroke="#fff" stroke-width="2" />
+                    <circle r="6" fill="#fff" stroke="#2563eb" stroke-width="3"><animateMotion dur="7s" repeatCount="indefinite" path="M30 130 L60 100 L150 100 L150 40 L195 40" /></circle>
+                  </svg>
+                  <div class="app__order"><div><small data-i18n="mb.order">Joriy buyurtma</small><b>5.7 km · 114 000</b></div><span class="app__btn" data-i18n="mb.done">Yakunlash</span></div>
+                </div>
+              </div>
+
+              <div class="phone phone--b">
+                <div class="phone__notch"></div>
+                <div class="phone__screen">
+                  <div class="app__top"><b data-i18n="mb.orders">Buyurtmalar</b><small>19.12.2026</small></div>
+                  <div class="app__list">
+                    <div class="app__li"><span class="dot dot--blue"></span><div><b>5.7 km</b><small>14:20</small></div><em>114 000</em></div>
+                    <div class="app__li"><span class="dot dot--green"></span><div><b>3.9 km</b><small>11:05</small></div><em>156 000</em></div>
+                    <div class="app__li"><span class="dot dot--green"></span><div><b>8.3 km</b><small>09:12</small></div><em>41 500</em></div>
+                    <div class="app__li"><span class="dot dot--green"></span><div><b>2.1 km</b><small>08:40</small></div><em>42 000</em></div>
+                  </div>
+                  <div class="app__total"><small data-i18n="m.income">Daromad</small><b>353 500</b></div>
+                </div>
+              </div>
+
+              <div class="float float--m">
+                <span class="float__ico float__ico--green"><i data-lucide="map-pin-check"></i></span>
+                <div><b data-i18n="mb.chip">Joylashuv yuborildi</b><small>GPS · 5 s</small></div>
               </div>
             </div>
-          </div>
-          <div class="mobile__text" data-aos="fade-left">
-            <span class="eyebrow" data-i18n="mb.eyebrow">Haydovchilar uchun</span>
-            <h2 data-i18n="mb.title">Haydovchi ilovasi panel bilan bog‘langan</h2>
-            <p data-i18n="mb.lead">Haydovchi telefonidan ishni boshlaydi — siz esa panelda buning natijasini darhol ko‘rasiz.</p>
-            <ul class="ticks">
-              <li data-i18n="mb.a">Smenani boshlash, tanaffus va yakunlash</li>
-              <li data-i18n="mb.b">Joylashuv avtomatik panelga yuboriladi</li>
-              <li data-i18n="mb.c">Buyurtmani boshlash, yetkazish va qaytish bosqichlari</li>
-              <li data-i18n="mb.d">Profil va avtomobil rasmini o‘zgartirish (siz ruxsat bergan bo‘lsa)</li>
-            </ul>
           </div>
         </div>
       </section>
