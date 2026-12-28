@@ -7,6 +7,7 @@
   /* ---------- language (uz = text written in index.html) ---------- */
   const UZ_EXTRA = {
     'meta.title': document.title,
+    'meta.desc': document.querySelector('meta[name="description"]')?.content || '',
     'fm.sending': 'Yuborilmoqda…',
     'fm.ok': 'Rahmat! Arizangiz qabul qilindi — tez orada aloqaga chiqamiz.',
     'fm.err': 'Yuborib bo‘lmadi. Birozdan so‘ng qayta urinib ko‘ring.',
@@ -28,6 +29,8 @@
     lang = next;
     document.documentElement.lang = next;
     document.title = t('meta.title');
+    const desc = $('meta[name="description"]');
+    if (desc && t('meta.desc')) desc.setAttribute('content', t('meta.desc'));
     $$('[data-i18n]').forEach((el) => {
       const text = t(el.dataset.i18n);
       if (text) el.innerHTML = text;
@@ -35,7 +38,7 @@
     $$('[data-i18n-ph]').forEach((el) => el.setAttribute('placeholder', t(el.dataset.i18nPh)));
     $$('.lang button').forEach((b) => b.classList.toggle('is-active', b.dataset.lang === next));
     try {
-      localStorage.setItem('cargotms-lang', next);
+      localStorage.setItem('ktms-lang', next);
     } catch {
       /* storage may be blocked */
     }
@@ -193,7 +196,7 @@
 
   let saved = null;
   try {
-    saved = localStorage.getItem('cargotms-lang');
+    saved = localStorage.getItem('ktms-lang');
   } catch {
     /* ignore */
   }

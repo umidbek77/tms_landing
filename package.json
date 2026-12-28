@@ -1,8 +1,8 @@
 {
-  "name": "tms-landing",
+  "name": "k-tms-landing",
   "version": "1.0.0",
   "private": true,
-  "description": "CargoTMS marketing landing page with a Telegram lead form",
+  "description": "K-TMS (K-TECH) marketing landing page with a Telegram lead form",
   "scripts": {
     "dev": "node dev-server.js",
     "test:lead": "node test/lead.test.js"

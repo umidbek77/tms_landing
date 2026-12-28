@@ -3,23 +3,90 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>CargoTMS — Transport boshqaruv tizimi | Avtoparkni real vaqtda boshqaring</title>
+    <title>K-TMS — Transport boshqaruv tizimi | Avtopark GPS monitoring va hisobotlar</title>
     <meta
       name="description"
-      content="CargoTMS: haydovchilar, avtomobillar, yetkazib berishlar va moliyani bitta panelda boshqaring. Real vaqt GPS monitoring, marshrut xaritasi, PDF hisobotlar, uz/ru/en."
+      content="K-TMS (K-TECH): haydovchilar, avtomobillar, yetkazib berishlar va moliyani bitta panelda boshqaring. Real vaqt GPS monitoring, marshrut xaritasi, PDF hisobotlar, uz/ru/en."
     />
+    <meta
+      name="keywords"
+      content="TMS, transport boshqaruv tizimi, avtopark boshqaruvi, GPS monitoring, logistika, yetkazib berish, haydovchilar nazorati, K-TMS, K-TECH, O'zbekiston"
+    />
+    <meta name="author" content="K-TECH" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://k-tms.uz/" />
+
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="CargoTMS — Transport boshqaruv tizimi" />
+    <meta property="og:site_name" content="K-TMS by K-TECH" />
+    <meta property="og:locale" content="uz_UZ" />
+    <meta property="og:locale:alternate" content="ru_RU" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:url" content="https://k-tms.uz/" />
+    <meta property="og:title" content="K-TMS — Transport boshqaruv tizimi" />
     <meta
       property="og:description"
       content="Butun avtoparkingizni bitta ekranda boshqaring: jonli GPS, buyurtmalar, moliya va PDF hisobotlar."
     />
-    <meta property="og:image" content="assets/og-image.png" />
-    <link rel="preload" as="image" href="assets/hero.jpg" />
+    <meta property="og:image" content="https://k-tms.uz/assets/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="K-TMS — avtoparkni bitta ekranda boshqaring" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="theme-color" content="#0a1a3f" />
-    <link rel="icon" type="image/png" href="assets/logo.png" />
+    <meta name="twitter:title" content="K-TMS — Transport boshqaruv tizimi" />
+    <meta name="twitter:description" content="Jonli GPS, buyurtmalar, moliya va PDF hisobotlar — bitta panelda." />
+    <meta name="twitter:image" content="https://k-tms.uz/assets/og-image.png" />
+
+    <meta name="theme-color" content="#0b284c" />
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="192x192" href="assets/logo-192.png" />
+    <link rel="shortcut icon" href="favicon.ico" />
     <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+    <link rel="manifest" href="site.webmanifest" />
+    <link rel="preload" as="image" href="assets/hero.jpg" fetchpriority="high" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://k-tms.uz/#org",
+            "name": "K-TECH",
+            "url": "https://k-tms.uz/",
+            "logo": "https://k-tms.uz/assets/logo-512.png"
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://k-tms.uz/#site",
+            "url": "https://k-tms.uz/",
+            "name": "K-TMS",
+            "inLanguage": ["uz", "ru", "en"],
+            "publisher": { "@id": "https://k-tms.uz/#org" }
+          },
+          {
+            "@type": "SoftwareApplication",
+            "name": "K-TMS",
+            "applicationCategory": "BusinessApplication",
+            "operatingSystem": "Web, Android, iOS",
+            "description": "Transport boshqaruv tizimi: jonli GPS monitoring, buyurtmalar, haydovchilar, moliya va PDF hisobotlar.",
+            "image": "https://k-tms.uz/assets/og-image.png",
+            "url": "https://k-tms.uz/",
+            "publisher": { "@id": "https://k-tms.uz/#org" },
+            "inLanguage": ["uz", "ru", "en"]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              { "@type": "Question", "name": "Tizimni ishga tushirish qancha vaqt oladi?", "acceptedAnswer": { "@type": "Answer", "text": "Avtomobillar va haydovchilarni kiritgach, panel darhol ishlaydi. Dastlabki sozlashda sizga yordam beramiz." } },
+              { "@type": "Question", "name": "Haydovchilar uchun alohida ilova bormi?", "acceptedAnswer": { "@type": "Answer", "text": "Ha. Haydovchi mobil ilova orqali smenani boshlaydi, buyurtmalarni bajaradi va joylashuvini yuboradi." } },
+              { "@type": "Question", "name": "Narxi qancha?", "acceptedAnswer": { "@type": "Answer", "text": "Narx avtopark hajmi va kerakli imkoniyatlarga bog‘liq. Ariza qoldiring — sizga mos taklif tayyorlaymiz." } },
+              { "@type": "Question", "name": "Ma’lumotlarim xavfsizmi?", "acceptedAnswer": { "@type": "Answer", "text": "Kirish rollar bo‘yicha cheklangan, har bir so‘rov server tomonida tekshiriladi, yuklangan fayllar esa faqat avtorizatsiyadan so‘ng ochiladi." } },
+              { "@type": "Question", "name": "Demo ko‘rish mumkinmi?", "acceptedAnswer": { "@type": "Answer", "text": "Albatta. Quyidagi formani to‘ldiring — demo vaqtini kelishib olamiz." } }
+            ]
+          }
+        ]
+      }
+    </script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -35,9 +102,9 @@
     <!-- ============ HEADER ============ -->
     <header class="header" id="header">
       <div class="container header__inner">
-        <a href="#top" class="brand" aria-label="CargoTMS">
-          <img src="assets/logo.png" alt="" width="36" height="36" />
-          <span>Cargo<b>TMS</b></span>
+        <a href="#top" class="brand" aria-label="K-TMS">
+          <img src="assets/logo.svg" alt="K-TMS logotipi" width="36" height="36" />
+          <span>K-<b>TMS</b></span>
         </a>
 
         <nav class="nav" id="nav" aria-label="Asosiy menyu">
@@ -74,7 +141,7 @@
             <span class="badge" data-aos="fade-down"><i data-lucide="sparkles"></i><span data-i18n="hero.badge">Transport boshqaruv tizimi</span></span>
             <h1 data-aos="fade-up" data-i18n="hero.title">Avtopark nazorati —<br /><em>bir ekranda</em></h1>
             <p class="lead" data-aos="fade-up" data-aos-delay="80" data-i18n="hero.lead">
-              CargoTMS — haydovchilar, avtomobillar, yetkazib berishlar va moliyani real vaqtda kuzatish hamda
+              K-TMS — haydovchilar, avtomobillar, yetkazib berishlar va moliyani real vaqtda kuzatish hamda
               hisobot olish uchun yagona platforma.
             </p>
             <div class="hero__cta" data-aos="fade-up" data-aos-delay="160">
@@ -94,7 +161,7 @@
                 src="assets/hero.jpg"
                 width="1672"
                 height="941"
-                alt="CargoTMS: boshqaruv paneli, haydovchi ilovasi va turli transport vositalari"
+                alt="K-TMS: boshqaruv paneli, haydovchi ilovasi va turli transport vositalari"
                 fetchpriority="high"
               />
             </figure>
@@ -537,17 +604,17 @@
     <!-- ============ FOOTER ============ -->
     <footer class="footer">
       <div class="container footer__inner">
-        <a href="#top" class="brand brand--light"><img src="assets/logo.png" alt="" width="32" height="32" /><span>Cargo<b>TMS</b></span></a>
-        <p data-i18n="ft.copy">Transport boshqaruv tizimi — avtoparkni raqamlashtirish uchun.</p>
-        <small>© <span id="year"></span> CargoTMS</small>
+        <a href="#top" class="brand brand--light"><img src="assets/logo.png" alt="" width="32" height="32" /><span>K-<b>TMS</b></span></a>
+        <p data-i18n="ft.copy">K-TMS — K-TECH tomonidan avtoparkni raqamlashtirish uchun yaratilgan transport boshqaruv tizimi.</p>
+        <small>© <span id="year"></span> K-TECH. K-TMS</small>
       </div>
     </footer>
 
     <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-    <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
-    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
-    <script src="js/i18n.js"></script>
-    <script src="js/main.js"></script>
+    <script defer src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+    <script defer src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script defer src="js/i18n.js"></script>
+    <script defer src="js/main.js"></script>
   </body>
 </html>

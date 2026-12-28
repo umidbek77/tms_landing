@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="190 210 880 840" role="img" aria-label="K-TMS">
+  <defs>
+    <mask id="k-holes" maskUnits="userSpaceOnUse" x="190" y="210" width="880" height="840">
+      <rect x="190" y="210" width="880" height="840" fill="#fff"/>
+      <circle cx="829" cy="349" r="79" fill="#000"/>
+      <circle cx="829" cy="899" r="79" fill="#000"/>
+    </mask>
+  </defs>
+  <g fill="#ffffff">
+    <ellipse cx="526" cy="350" rx="114" ry="118"/>
+    <ellipse cx="333" cy="628" rx="118" ry="122"/>
+    <ellipse cx="930" cy="628" rx="118" ry="122"/>
+    <ellipse cx="522" cy="900" rx="119" ry="122"/>
+  </g>
+  <g fill="#2cc26d" mask="url(#k-holes)">
+    <circle cx="829" cy="349" r="115"/>
+    <circle cx="829" cy="899" r="115"/>
+    <path d="M717 349V380C717 440 680 485 600 505C530 522 490 570 490 625C490 680 530 725 590 742C680 765 717 820 717 899H829L843 782C770 765 710 700 710 625C710 550 770 485 843 467L829 349Z"/>
+  </g>
+</svg>

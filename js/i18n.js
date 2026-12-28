@@ -1,7 +1,8 @@
 /* Translations. Uzbek is the source text inside index.html, so only ru/en live here. */
 window.I18N = {
   ru: {
-    'meta.title': 'CargoTMS — Система управления транспортом | Управляйте автопарком в реальном времени',
+    'meta.title': 'K-TMS — Система управления транспортом | GPS-мониторинг автопарка и отчёты',
+    'meta.desc': 'K-TMS (K-TECH): водители, автомобили, доставки и финансы на одной панели. GPS-мониторинг онлайн, карта маршрутов, PDF-отчёты, узбекский, русский и английский языки.',
     'nav.features': 'Возможности',
     'nav.showcase': 'Интерфейс',
     'nav.mobile': 'Мобильное приложение',
@@ -11,7 +12,7 @@ window.I18N = {
     'hero.badge': 'Система управления транспортом',
     'hero.title': 'Весь автопарк —<br /><em>на одном экране</em>',
     'hero.lead':
-      'CargoTMS — единая платформа для наблюдения за водителями, автомобилями, доставками и финансами в реальном времени и получения отчётов.',
+      'K-TMS — единая платформа для наблюдения за водителями, автомобилями, доставками и финансами в реальном времени и получения отчётов.',
     'hero.cta1': 'Запросить бесплатное демо',
     'hero.cta2': 'Посмотреть возможности',
     'hero.p1': 'GPS-мониторинг онлайн',
@@ -71,7 +72,7 @@ window.I18N = {
     'ft.8d': 'О важных событиях — сразу в панели: потеря GPS, новый заказ и другое.',
     'ft.9t': '3 языка, светлая и тёмная тема',
     'ft.9d': 'Панель на узбекском, русском и английском. Выберите удобную тему.',
-    'ft.copy': 'Система управления транспортом — для цифровизации автопарка.',
+    'ft.copy': 'K-TMS — система управления транспортом от K-TECH для цифровизации автопарка.',
 
     'sc.eyebrow': 'Что внутри',
     'sc.title': 'Простая, быстрая и понятная панель',
@@ -174,7 +175,8 @@ window.I18N = {
   },
 
   en: {
-    'meta.title': 'CargoTMS — Transport Management System | Run your fleet in real time',
+    'meta.title': 'K-TMS — Transport Management System | Fleet GPS monitoring and reports',
+    'meta.desc': 'K-TMS (K-TECH): manage drivers, vehicles, deliveries and finances in one dashboard. Live GPS monitoring, route maps, PDF reports, Uzbek, Russian and English.',
     'nav.features': 'Features',
     'nav.showcase': 'Preview',
     'nav.mobile': 'Mobile app',
@@ -184,7 +186,7 @@ window.I18N = {
     'hero.badge': 'Transport management system',
     'hero.title': 'Your whole fleet —<br /><em>on one screen</em>',
     'hero.lead':
-      'CargoTMS is a single platform to track drivers, vehicles, deliveries and finances in real time, and to get reports.',
+      'K-TMS is a single platform to track drivers, vehicles, deliveries and finances in real time, and to get reports.',
     'hero.cta1': 'Request a free demo',
     'hero.cta2': 'See the features',
     'hero.p1': 'Live GPS monitoring',
@@ -244,7 +246,7 @@ window.I18N = {
     'ft.8d': 'Important events right in the panel: GPS loss, a new order and more.',
     'ft.9t': '3 languages, light and dark mode',
     'ft.9d': 'The panel speaks Uzbek, Russian and English. Pick the theme that suits your eyes.',
-    'ft.copy': 'Transport management system — to digitise your fleet.',
+    'ft.copy': 'K-TMS — a transport management system by K-TECH to digitise your fleet.',
 
     'sc.eyebrow': 'What’s inside',
     'sc.title': 'A simple, fast and clear panel',

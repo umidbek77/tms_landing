@@ -1,9 +1,10 @@
 /* =========================================================
-   CargoTMS landing — design tokens
+   K-TMS landing (K-TECH) — design tokens
    ========================================================= */
 :root {
-  --navy: #0a1a3f;
-  --navy-2: #0f2557;
+  --navy: #0b284c;
+  --navy-2: #0f3463;
+  --brand-green: #2cc26d;
   --blue: #2563eb;
   --blue-2: #1d4ed8;
   --sky: #38bdf8;
@@ -178,6 +179,11 @@ button {
 }
 .brand img {
   border-radius: 8px;
+}
+/* the logo's navy dots disappear on dark bars, so swap to the white variant there */
+.header.is-scrolled .brand img,
+.brand--light img {
+  content: url('../assets/logo-light.svg');
 }
 .nav {
   display: flex;

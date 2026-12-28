@@ -1,4 +1,4 @@
-# CargoTMS — landing page
+# K-TMS — landing page (K-TECH)
 
 Bitta sahifali marketing sayti (HTML + CSS + JS) va arizalarni Telegram botga yuboradigan serverless funksiya.
 
@@ -29,7 +29,7 @@ test/lead.test.js funksiya testi (tarmoqsiz)
 |---|---|
 | `TELEGRAM_BOT_TOKEN` | BotFather tokeni |
 | `TELEGRAM_CHAT_ID` | Arizalar keladigan chat ID |
-| `ALLOWED_ORIGIN` | ixtiyoriy, masalan `https://cargotms.uz` |
+| `ALLOWED_ORIGIN` | ixtiyoriy, masalan `https://k-tms.uz` |
 
 > Token hech qachon repoga commit qilinmaydi: `.env` `.gitignore` da.
 
@@ -48,6 +48,13 @@ npm run test:lead        # funksiya testi
 3. Deploy. `/api/lead` avtomatik funksiya sifatida ishlaydi.
 
 Forma himoyasi: yashirin honeypot maydon, server tomonida tekshiruv va HTML-escape, IP bo'yicha cheklov (10 daqiqada 4 ta).
+
+## SEO
+
+- `index.html`: title/description, canonical, Open Graph, Twitter Card, JSON-LD (Organization, WebSite, SoftwareApplication, FAQPage).
+- `robots.txt`, `sitemap.xml`, `site.webmanifest`, `favicon.ico`/`favicon.svg`.
+- **Domen:** hozircha hamma joyda `https://k-tms.uz` ishlatilgan (placeholder). Haqiqiy domen bo'lsa, `index.html`, `robots.txt`, `sitemap.xml` va `ALLOWED_ORIGIN` da almashtiring.
+- Logo: `assets/logo.svg` (och fon uchun), `assets/logo-light.svg` (to'q fon uchun), PNG variantlar va `og-image.png` (1200×630).
 
 ## Kontent haqida
 

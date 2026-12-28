@@ -4,7 +4,7 @@
  * The bot token lives ONLY in server environment variables (never in the browser):
  *   TELEGRAM_BOT_TOKEN   token from @BotFather
  *   TELEGRAM_CHAT_ID     chat / group / channel id that receives the applications
- *   ALLOWED_ORIGIN       optional, e.g. https://cargotms.uz — rejects other sites
+ *   ALLOWED_ORIGIN       optional, e.g. https://k-tms.uz — rejects other sites
  */
 
 const MAX = { name: 80, company: 100, message: 600 };
@@ -43,7 +43,7 @@ function parseBody(req) {
 
 function buildMessage({ name, phone, company, fleet, message, lang }) {
   const lines = [
-    '🚚 <b>CargoTMS — yangi ariza</b>',
+    '🚚 <b>K-TMS — yangi ariza</b>',
     '',
     `👤 <b>Ism:</b> ${escapeHtml(name)}`,
     `📞 <b>Telefon:</b> ${escapeHtml(phone)}`,
