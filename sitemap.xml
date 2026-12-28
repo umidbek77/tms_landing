@@ -1,9 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://k-tms.uz/</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://k-tms.uz/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://k-tms.uz/ru/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://k-tms.uz/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://k-tms.uz/"/>
+  </url>
+  <url>
+    <loc>https://k-tms.uz/ru/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://k-tms.uz/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://k-tms.uz/ru/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://k-tms.uz/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://k-tms.uz/"/>
+  </url>
+  <url>
+    <loc>https://k-tms.uz/en/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://k-tms.uz/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://k-tms.uz/ru/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://k-tms.uz/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://k-tms.uz/"/>
   </url>
 </urlset>

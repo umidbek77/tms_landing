@@ -4,10 +4,8 @@
   const $ = (selector, root = document) => root.querySelector(selector);
   const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
 
-  /* ---------- language (uz = text written in index.html) ---------- */
-  const UZ_EXTRA = {
-    'meta.title': document.title,
-    'meta.desc': document.querySelector('meta[name="description"]')?.content || '',
+  /* ---------- language: each language is its own static page (/, /ru/, /en/); only form messages are looked up here ---------- */
+  const UZ_MESSAGES = {
     'fm.sending': 'Yuborilmoqda…',
     'fm.ok': 'Rahmat! Arizangiz qabul qilindi — tez orada aloqaga chiqamiz.',
     'fm.err': 'Yuborib bo‘lmadi. Birozdan so‘ng qayta urinib ko‘ring.',
@@ -15,39 +13,11 @@
     'fm.wait': 'Juda ko‘p urinish. Birozdan so‘ng qayta urinib ko‘ring.',
   };
   const LANGS = ['uz', 'ru', 'en'];
-  const dict = { uz: { ...UZ_EXTRA }, ...window.I18N };
-
-  // Remember the Uzbek source so we can switch back to it.
-  $$('[data-i18n]').forEach((el) => (dict.uz[el.dataset.i18n] = el.innerHTML.trim()));
-  $$('[data-i18n-ph]').forEach((el) => (dict.uz[el.dataset.i18nPh] = el.getAttribute('placeholder')));
-
-  let lang = 'uz';
-  const t = (key) => dict[lang]?.[key] ?? dict.uz[key] ?? '';
-
-  function setLang(next) {
-    if (!LANGS.includes(next)) return;
-    lang = next;
-    document.documentElement.lang = next;
-    document.title = t('meta.title');
-    const desc = $('meta[name="description"]');
-    if (desc && t('meta.desc')) desc.setAttribute('content', t('meta.desc'));
-    $$('[data-i18n]').forEach((el) => {
-      const text = t(el.dataset.i18n);
-      if (text) el.innerHTML = text;
-    });
-    $$('[data-i18n-ph]').forEach((el) => el.setAttribute('placeholder', t(el.dataset.i18nPh)));
-    $$('.lang button').forEach((b) => b.classList.toggle('is-active', b.dataset.lang === next));
-    try {
-      localStorage.setItem('ktms-lang', next);
-    } catch {
-      /* storage may be blocked */
-    }
-    refreshIcons();
-  }
+  const page = document.documentElement.lang;
+  const lang = LANGS.includes(page) ? page : 'uz';
+  const t = (key) => (lang === 'uz' ? UZ_MESSAGES : window.I18N?.[lang])?.[key] ?? UZ_MESSAGES[key] ?? '';
 
   const refreshIcons = () => window.lucide?.createIcons();
-
-  $$('.lang button').forEach((b) => b.addEventListener('click', () => setLang(b.dataset.lang)));
 
   /* ---------- header ---------- */
   const header = $('#header');
@@ -194,14 +164,5 @@
 
   window.AOS?.init({ duration: 700, easing: 'ease-out-cubic', once: true, offset: 60 });
 
-  let saved = null;
-  try {
-    saved = localStorage.getItem('ktms-lang');
-  } catch {
-    /* ignore */
-  }
-  const browser = (navigator.language || '').slice(0, 2);
-  const initial = LANGS.includes(saved) ? saved : browser === 'ru' ? 'ru' : 'uz';
-  if (initial !== 'uz') setLang(initial);
-  else refreshIcons();
+  refreshIcons();
 })();

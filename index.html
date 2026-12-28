@@ -15,6 +15,10 @@
     <meta name="author" content="K-TECH" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
     <link rel="canonical" href="https://k-tms.uz/" />
+    <link rel="alternate" hreflang="uz" href="https://k-tms.uz/" />
+    <link rel="alternate" hreflang="ru" href="https://k-tms.uz/ru/" />
+    <link rel="alternate" hreflang="en" href="https://k-tms.uz/en/" />
+    <link rel="alternate" hreflang="x-default" href="https://k-tms.uz/" />
 
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="K-TMS by K-TECH" />
@@ -37,12 +41,12 @@
     <meta name="twitter:image" content="https://k-tms.uz/assets/og-image.png" />
 
     <meta name="theme-color" content="#0b284c" />
-    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
-    <link rel="icon" type="image/png" sizes="192x192" href="assets/logo-192.png" />
-    <link rel="shortcut icon" href="favicon.ico" />
-    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
-    <link rel="manifest" href="site.webmanifest" />
-    <link rel="preload" as="image" href="assets/hero.jpg" fetchpriority="high" />
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/logo-192.png" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="preload" as="image" href="/assets/hero.jpg" fetchpriority="high" />
 
     <script type="application/ld+json">
       {
@@ -95,7 +99,7 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
-    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="/css/style.css" />
   </head>
 
   <body>
@@ -103,7 +107,7 @@
     <header class="header" id="header">
       <div class="container header__inner">
         <a href="#top" class="brand" aria-label="K-TMS">
-          <img src="assets/logo.svg" alt="K-TMS logotipi" width="36" height="36" />
+          <img src="/assets/logo.svg" alt="K-TMS logotipi" width="36" height="36" />
           <span>K-<b>TMS</b></span>
         </a>
 
@@ -115,11 +119,11 @@
         </nav>
 
         <div class="header__actions">
-          <div class="lang" role="group" aria-label="Til">
-            <button type="button" data-lang="uz" class="is-active">UZ</button>
-            <button type="button" data-lang="ru">RU</button>
-            <button type="button" data-lang="en">EN</button>
-          </div>
+          <nav class="lang" aria-label="Til">
+            <a href="/" hreflang="uz" lang="uz" class="is-active" aria-current="true">UZ</a>
+            <a href="/ru/" hreflang="ru" lang="ru">RU</a>
+            <a href="/en/" hreflang="en" lang="en">EN</a>
+          </nav>
           <a href="#contact" class="btn btn--primary btn--sm header__cta" data-i18n="nav.cta">Ariza qoldirish</a>
           <button class="burger" id="burger" type="button" aria-label="Menyu" aria-expanded="false">
             <span></span><span></span><span></span>
@@ -158,7 +162,7 @@
           <div class="hero__stage" data-aos="fade-up" data-aos-delay="120">
             <figure class="hero__art">
               <img
-                src="assets/hero.jpg"
+                src="/assets/hero.jpg"
                 width="1672"
                 height="941"
                 alt="K-TMS: boshqaruv paneli, haydovchi ilovasi va turli transport vositalari"
@@ -604,7 +608,7 @@
     <!-- ============ FOOTER ============ -->
     <footer class="footer">
       <div class="container footer__inner">
-        <a href="#top" class="brand brand--light"><img src="assets/logo.png" alt="" width="32" height="32" /><span>K-<b>TMS</b></span></a>
+        <a href="#top" class="brand brand--light"><img src="/assets/logo.svg" alt="K-TMS logotipi" width="32" height="32" /><span>K-<b>TMS</b></span></a>
         <p data-i18n="ft.copy">K-TMS — K-TECH tomonidan avtoparkni raqamlashtirish uchun yaratilgan transport boshqaruv tizimi.</p>
         <small>© <span id="year"></span> K-TECH. K-TMS</small>
       </div>
@@ -614,7 +618,7 @@
 
     <script defer src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
     <script defer src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
-    <script defer src="js/i18n.js"></script>
-    <script defer src="js/main.js"></script>
+    <script defer src="/js/i18n.js"></script>
+    <script defer src="/js/main.js"></script>
   </body>
 </html>

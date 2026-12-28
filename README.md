@@ -12,7 +12,9 @@ Bitta sahifali marketing sayti (HTML + CSS + JS) va arizalarni Telegram botga yu
 index.html        sahifa (matn o'zbekcha, tarjimalar js/i18n.js da)
 css/style.css     dizayn
 js/main.js        til almashtirish, tablar, forma, animatsiya
-js/i18n.js        ru / en tarjimalari
+js/i18n.js        ru / en tarjimalari (build uchun manba)
+scripts/build-langs.js  index.html + i18n.js dan /ru/ va /en/ sahifalari va sitemap.xml ni yaratadi
+ru/, en/          GENERATSIYA QILINGAN sahifalar — qo'lda tahrirlamang
 api/lead.js       POST /api/lead → Telegram (Vercel funksiyasi)
 dev-server.js     lokal server (statik fayllar + /api/lead)
 test/lead.test.js funksiya testi (tarmoqsiz)
@@ -51,6 +53,7 @@ Forma himoyasi: yashirin honeypot maydon, server tomonida tekshiruv va HTML-esca
 
 ## SEO
 
+- **Har bir til — alohida URL:** `/` (uz), `/ru/`, `/en/`, o'zaro `hreflang` bilan. `index.html` yoki `js/i18n.js` o'zgarsa: `npm run build` ni ishga tushirib, `ru/`, `en/` va `sitemap.xml` ni commit qiling.
 - `index.html`: title/description, canonical, Open Graph, Twitter Card, JSON-LD (Organization, WebSite, SoftwareApplication, FAQPage).
 - `robots.txt`, `sitemap.xml`, `site.webmanifest`, `favicon.ico`/`favicon.svg`.
 - **Domen:** hozircha hamma joyda `https://k-tms.uz` ishlatilgan (placeholder). Haqiqiy domen bo'lsa, `index.html`, `robots.txt`, `sitemap.xml` va `ALLOWED_ORIGIN` da almashtiring.

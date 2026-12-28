@@ -27,7 +27,15 @@ http
       })
       return
     }
-    const file = path.join(__dirname, url.pathname === '/' ? 'index.html' : decodeURIComponent(url.pathname))
+    let file = path.join(__dirname, decodeURIComponent(url.pathname))
+    if (file.startsWith(__dirname) && fs.existsSync(file) && fs.statSync(file).isDirectory()) {
+      if (!url.pathname.endsWith('/')) {
+        res.statusCode = 301
+        res.setHeader('Location', url.pathname + '/')
+        return res.end()
+      }
+      file = path.join(file, 'index.html')
+    }
     if (!file.startsWith(__dirname) || !fs.existsSync(file) || fs.statSync(file).isDirectory()) {
       res.statusCode = 404
       return res.end('Not found')

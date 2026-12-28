@@ -5,6 +5,7 @@
   "description": "K-TMS (K-TECH) marketing landing page with a Telegram lead form",
   "scripts": {
     "dev": "node dev-server.js",
+    "build": "node scripts/build-langs.js",
     "test:lead": "node test/lead.test.js"
   },
   "engines": { "node": ">=18" }

@@ -1,0 +1,665 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>K-TMS — Система управления транспортом | GPS-мониторинг автопарка и отчёты</title>
+    <meta
+      name="description"
+      content="K-TMS (K-TECH): водители, автомобили, доставки и финансы на одной панели. GPS-мониторинг онлайн, карта маршрутов, PDF-отчёты, узбекский, русский и английский языки."
+    />
+    <meta
+      name="keywords"
+      content="TMS, система управления транспортом, управление автопарком, GPS-мониторинг, логистика, доставка, контроль водителей, K-TMS, K-TECH, Узбекистан"
+    />
+    <meta name="author" content="K-TECH" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://k-tms.uz/ru/" />
+    <link rel="alternate" hreflang="uz" href="https://k-tms.uz/" />
+    <link rel="alternate" hreflang="ru" href="https://k-tms.uz/ru/" />
+    <link rel="alternate" hreflang="en" href="https://k-tms.uz/en/" />
+    <link rel="alternate" hreflang="x-default" href="https://k-tms.uz/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="K-TMS by K-TECH" />
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:locale:alternate" content="uz_UZ" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:url" content="https://k-tms.uz/ru/" />
+    <meta property="og:title" content="K-TMS — Система управления транспортом" />
+    <meta
+      property="og:description"
+      content="Управляйте всем автопарком на одном экране: живой GPS, заказы, финансы и PDF-отчёты."
+    />
+    <meta property="og:image" content="https://k-tms.uz/assets/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="K-TMS — управляйте автопарком на одном экране" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="K-TMS — Система управления транспортом" />
+    <meta name="twitter:description" content="Живой GPS, заказы, финансы и PDF-отчёты — на одной панели." />
+    <meta name="twitter:image" content="https://k-tms.uz/assets/og-image.png" />
+
+    <meta name="theme-color" content="#0b284c" />
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/logo-192.png" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="preload" as="image" href="/assets/hero.jpg" fetchpriority="high" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://k-tms.uz/#org",
+            "name": "K-TECH",
+            "url": "https://k-tms.uz/",
+            "logo": "https://k-tms.uz/assets/logo-512.png"
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://k-tms.uz/#site",
+            "url": "https://k-tms.uz/ru/",
+            "name": "K-TMS",
+            "inLanguage": [
+              "uz",
+              "ru",
+              "en"
+            ],
+            "publisher": {
+              "@id": "https://k-tms.uz/#org"
+            }
+          },
+          {
+            "@type": "SoftwareApplication",
+            "name": "K-TMS",
+            "applicationCategory": "BusinessApplication",
+            "operatingSystem": "Web, Android, iOS",
+            "description": "K-TMS (K-TECH): водители, автомобили, доставки и финансы на одной панели. GPS-мониторинг онлайн, карта маршрутов, PDF-отчёты, узбекский, русский и английский языки.",
+            "image": "https://k-tms.uz/assets/og-image.png",
+            "url": "https://k-tms.uz/ru/",
+            "publisher": {
+              "@id": "https://k-tms.uz/#org"
+            },
+            "inLanguage": [
+              "uz",
+              "ru",
+              "en"
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Сколько времени занимает запуск системы?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Как только вы внесёте автомобили и водителей, панель сразу работает. С первичной настройкой мы поможем."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Есть ли отдельное приложение для водителей?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Да. Через мобильное приложение водитель открывает смену, выполняет заказы и передаёт своё местоположение."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Сколько это стоит?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Цена зависит от размера автопарка и нужных возможностей. Оставьте заявку — подготовим подходящее предложение."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Мои данные в безопасности?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Доступ ограничен по ролям, каждый запрос проверяется на сервере, а загруженные файлы открываются только после авторизации."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Можно ли посмотреть демо?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Конечно. Заполните форму ниже — согласуем время демонстрации."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+
+  <body>
+    <!-- ============ HEADER ============ -->
+    <header class="header" id="header">
+      <div class="container header__inner">
+        <a href="#top" class="brand" aria-label="K-TMS">
+          <img src="/assets/logo.svg" alt="Логотип K-TMS" width="36" height="36" />
+          <span>K-<b>TMS</b></span>
+        </a>
+
+        <nav class="nav" id="nav" aria-label="Главное меню">
+          <a href="#features" data-i18n="nav.features">Возможности</a>
+          <a href="#showcase" data-i18n="nav.showcase">Интерфейс</a>
+          <a href="#mobile" data-i18n="nav.mobile">Мобильное приложение</a>
+          <a href="#faq" data-i18n="nav.faq">Вопросы</a>
+        </nav>
+
+        <div class="header__actions">
+          <nav class="lang" aria-label="Язык">
+            <a href="/" hreflang="uz" lang="uz">UZ</a>
+            <a href="/ru/" hreflang="ru" lang="ru" class="is-active" aria-current="true">RU</a>
+            <a href="/en/" hreflang="en" lang="en">EN</a>
+          </nav>
+          <a href="#contact" class="btn btn--primary btn--sm header__cta" data-i18n="nav.cta">Оставить заявку</a>
+          <button class="burger" id="burger" type="button" aria-label="Menyu" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- ============ HERO ============ -->
+      <section class="hero">
+        <div class="hero__bg" aria-hidden="true">
+          <span class="hero__orb hero__orb--1" data-parallax="0.12"></span>
+          <span class="hero__orb hero__orb--2" data-parallax="-0.1"></span>
+        </div>
+
+        <div class="container hero__grid">
+          <div class="hero__copy">
+            <span class="badge" data-aos="fade-down"><i data-lucide="sparkles"></i><span data-i18n="hero.badge">Система управления транспортом</span></span>
+            <h1 data-aos="fade-up" data-i18n="hero.title">Весь автопарк —<br /><em>на одном экране</em></h1>
+            <p class="lead" data-aos="fade-up" data-aos-delay="80" data-i18n="hero.lead">K-TMS — единая платформа для наблюдения за водителями, автомобилями, доставками и финансами в реальном времени и получения отчётов.</p>
+            <div class="hero__cta" data-aos="fade-up" data-aos-delay="160">
+              <a href="#contact" class="btn btn--primary btn--lg" data-i18n="hero.cta1">Запросить бесплатное демо</a>
+              <a href="#features" class="btn btn--outline btn--lg" data-i18n="hero.cta2">Посмотреть возможности</a>
+            </div>
+            <ul class="hero__points" data-aos="fade-up" data-aos-delay="220">
+              <li><i data-lucide="check-circle-2"></i><span data-i18n="hero.p1">GPS-мониторинг онлайн</span></li>
+              <li><i data-lucide="check-circle-2"></i><span data-i18n="hero.p2">PDF-отчёты</span></li>
+              <li><i data-lucide="check-circle-2"></i><span data-i18n="hero.p3">Узбекский, русский, английский</span></li>
+            </ul>
+          </div>
+
+          <div class="hero__stage" data-aos="fade-up" data-aos-delay="120">
+            <figure class="hero__art">
+              <img
+                src="/assets/hero.jpg"
+                width="1672"
+                height="941"
+                alt="K-TMS: панель управления, приложение водителя и разные транспортные средства"
+                fetchpriority="high"
+              />
+            </figure>
+            <div class="float float--a" data-parallax="-0.06">
+              <span class="float__ico float__ico--blue"><i data-lucide="navigation"></i></span>
+              <div><b data-i18n="f.live">Живое наблюдение</b><small data-i18n="f.live2">Обновление каждые 5 секунд</small></div>
+            </div>
+            <div class="float float--b" data-parallax="0.08">
+              <span class="float__ico float__ico--green"><i data-lucide="file-down"></i></span>
+              <div><b data-i18n="f.pdf">PDF-отчёт</b><small data-i18n="f.pdf2">Готов в один клик</small></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ PROBLEM → SOLUTION ============ -->
+      <section class="section" id="problem">
+        <div class="container">
+          <div class="head" data-aos="fade-up">
+            <span class="eyebrow" data-i18n="pr.eyebrow">Знакомая ситуация?</span>
+            <h2 data-i18n="pr.title">Откажитесь от бумаги, Excel и бесконечных звонков</h2>
+            <p data-i18n="pr.lead">Где водитель, на каком этапе заказ, какая выручка за день — ответы на эти вопросы теперь за несколько секунд.</p>
+          </div>
+          <div class="pairs">
+            <article class="pair" data-aos="fade-up">
+              <div class="pair__bad"><i data-lucide="phone-call"></i><span data-i18n="pr.b1">Постоянные звонки водителям: «Где вы?»</span></div>
+              <i class="pair__arrow" data-lucide="arrow-down"></i>
+              <div class="pair__good"><i data-lucide="map-pinned"></i><span data-i18n="pr.g1">Каждый автомобиль виден на карте онлайн</span></div>
+            </article>
+            <article class="pair" data-aos="fade-up" data-aos-delay="100">
+              <div class="pair__bad"><i data-lucide="file-spreadsheet"></i><span data-i18n="pr.b2">Таблицы Excel, ошибки в записях и ручные подсчёты</span></div>
+              <i class="pair__arrow" data-lucide="arrow-down"></i>
+              <div class="pair__good"><i data-lucide="bar-chart-3"></i><span data-i18n="pr.g2">Цена, расстояние и доход считаются автоматически</span></div>
+            </article>
+            <article class="pair" data-aos="fade-up" data-aos-delay="200">
+              <div class="pair__bad"><i data-lucide="help-circle"></i><span data-i18n="pr.b3">Дни на сбор данных, когда нужен отчёт</span></div>
+              <i class="pair__arrow" data-lucide="arrow-down"></i>
+              <div class="pair__good"><i data-lucide="file-check-2"></i><span data-i18n="pr.g3">Готовый PDF-отчёт за любой период</span></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ FEATURES ============ -->
+      <section class="section section--tint" id="features">
+        <div class="container">
+          <div class="head" data-aos="fade-up">
+            <span class="eyebrow" data-i18n="ft.eyebrow">Возможности</span>
+            <h2 data-i18n="ft.title">Всё, что нужно транспортному бизнесу</h2>
+          </div>
+          <div class="cards">
+            <article class="card" data-aos="fade-up">
+              <span class="ico ico--blue"><i data-lucide="radar"></i></span>
+              <h3 data-i18n="ft.1t">Живой мониторинг</h3>
+              <p data-i18n="ft.1d">Автомобили на карте в реальном времени: в пути, свободны, на перерыве или без связи. Если GPS пропал — вы видите сразу.</p>
+            </article>
+            <article class="card" data-aos="fade-up" data-aos-delay="60">
+              <span class="ico ico--violet"><i data-lucide="route"></i></span>
+              <h3 data-i18n="ft.2t">Заказ и карта маршрута</h3>
+              <p data-i18n="ft.2d">Для каждого заказа — плановый маршрут и реальный путь водителя на одной карте.</p>
+            </article>
+            <article class="card" data-aos="fade-up" data-aos-delay="120">
+              <span class="ico ico--green"><i data-lucide="users-round"></i></span>
+              <h3 data-i18n="ft.3t">Управление водителями</h3>
+              <p data-i18n="ft.3d">Профиль, закрепление и открепление автомобиля, активация или блокировка — всё в одном месте.</p>
+            </article>
+            <article class="card" data-aos="fade-up">
+              <span class="ico ico--amber"><i data-lucide="truck"></i></span>
+              <h3 data-i18n="ft.4t">Автомобили и тарифы</h3>
+              <p data-i18n="ft.4d">Цена за 1 км для каждого автомобиля. Тариф изменился — цена прошлых заказов остаётся прежней.</p>
+            </article>
+            <article class="card" data-aos="fade-up" data-aos-delay="60">
+              <span class="ico ico--rose"><i data-lucide="wallet-cards"></i></span>
+              <h3 data-i18n="ft.5t">Доходы, расходы и касса</h3>
+              <p data-i18n="ft.5d">Доходы, расходы и сдача кассы водителями — с процессом подтверждения.</p>
+            </article>
+            <article class="card" data-aos="fade-up" data-aos-delay="120">
+              <span class="ico ico--sky"><i data-lucide="file-bar-chart-2"></i></span>
+              <h3 data-i18n="ft.6t">Отчёты и PDF</h3>
+              <p data-i18n="ft.6d">Общий отчёт, по водителю и по доставкам. Выберите период — аккуратный PDF готов.</p>
+            </article>
+            <article class="card" data-aos="fade-up">
+              <span class="ico ico--indigo"><i data-lucide="shield-check"></i></span>
+              <h3 data-i18n="ft.7t">Роли и права</h3>
+              <p data-i18n="ft.7d">Отдельные права для администратора и менеджера. Каждый запрос проверяется на сервере.</p>
+            </article>
+            <article class="card" data-aos="fade-up" data-aos-delay="60">
+              <span class="ico ico--teal"><i data-lucide="bell-ring"></i></span>
+              <h3 data-i18n="ft.8t">Уведомления</h3>
+              <p data-i18n="ft.8d">О важных событиях — сразу в панели: потеря GPS, новый заказ и другое.</p>
+            </article>
+            <article class="card" data-aos="fade-up" data-aos-delay="120">
+              <span class="ico ico--slate"><i data-lucide="languages"></i></span>
+              <h3 data-i18n="ft.9t">3 языка, светлая и тёмная тема</h3>
+              <p data-i18n="ft.9d">Панель на узбекском, русском и английском. Выберите удобную тему.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ SHOWCASE ============ -->
+      <section class="section" id="showcase">
+        <div class="container">
+          <div class="head" data-aos="fade-up">
+            <span class="eyebrow" data-i18n="sc.eyebrow">Что внутри</span>
+            <h2 data-i18n="sc.title">Простая, быстрая и понятная панель</h2>
+          </div>
+
+          <div class="tabs" role="tablist" data-aos="fade-up">
+            <button class="tab is-active" role="tab" data-tab="t1"><i data-lucide="layout-dashboard"></i><span data-i18n="sc.t1">Дашборд</span></button>
+            <button class="tab" role="tab" data-tab="t2"><i data-lucide="map-pinned"></i><span data-i18n="sc.t2">Мониторинг</span></button>
+            <button class="tab" role="tab" data-tab="t3"><i data-lucide="package"></i><span data-i18n="sc.t3">Доставки</span></button>
+            <button class="tab" role="tab" data-tab="t4"><i data-lucide="file-bar-chart"></i><span data-i18n="sc.t4">Отчёты</span></button>
+          </div>
+
+          <!-- T1 -->
+          <div class="pane is-active" id="t1" role="tabpanel">
+            <div class="pane__text">
+              <h3 data-i18n="sc.1h">Картина дня — с одного взгляда</h3>
+              <ul class="ticks">
+                <li data-i18n="sc.1a">Число активных доставок и водителей онлайн</li>
+                <li data-i18n="sc.1b">Доход за сегодня и выбранный период</li>
+                <li data-i18n="sc.1c">Недельный график и самые активные водители</li>
+                <li data-i18n="sc.1d">Выбор периода: сегодня, неделя, месяц, год или свой диапазон</li>
+              </ul>
+            </div>
+            <div class="win">
+              <div class="win__bar"><i></i><i></i><i></i><span>dashboard</span></div>
+              <div class="dash dash--wide">
+                <div class="kpis kpis--4">
+                  <div class="kpi"><small data-i18n="m.active">Активные доставки</small><b>12</b></div>
+                  <div class="kpi"><small data-i18n="m.online">Водителей онлайн</small><b>18<s>/24</s></b></div>
+                  <div class="kpi"><small data-i18n="m.income">Доход сегодня</small><b>4.85M</b></div>
+                  <div class="kpi"><small data-i18n="m.cars">Автомобили</small><b>24</b></div>
+                </div>
+                <div class="panel">
+                  <div class="panel__head"><b data-i18n="m.income2">Динамика дохода</b><small>30d</small></div>
+                  <svg class="line" viewBox="0 0 520 130" preserveAspectRatio="none" aria-hidden="true">
+                    <defs>
+                      <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0" stop-color="#2563eb" stop-opacity=".35" />
+                        <stop offset="1" stop-color="#2563eb" stop-opacity="0" />
+                      </linearGradient>
+                    </defs>
+                    <path d="M0 100 C40 90 60 60 100 70 S170 110 210 80 S280 30 330 50 S410 95 450 55 S500 20 520 28 V130 H0Z" fill="url(#g2)" />
+                    <path d="M0 100 C40 90 60 60 100 70 S170 110 210 80 S280 30 330 50 S410 95 450 55 S500 20 520 28" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round" />
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- T2 -->
+          <div class="pane" id="t2" role="tabpanel">
+            <div class="pane__text">
+              <h3 data-i18n="sc.2h">Каждый автомобиль — на карте онлайн</h3>
+              <ul class="ticks">
+                <li data-i18n="sc.2a">Цвета статусов: свободен, доставляет, возвращается, перерыв, нет связи</li>
+                <li data-i18n="sc.2b">Нажмите на автомобиль — водитель, номер и данные о маршруте</li>
+                <li data-i18n="sc.2c">Пройденный водителем путь показан линией</li>
+                <li data-i18n="sc.2d">Фильтр по статусу и поиск</li>
+              </ul>
+            </div>
+            <div class="win">
+              <div class="win__bar"><i></i><i></i><i></i><span>monitoring</span></div>
+              <div class="mon">
+                <svg class="map" viewBox="0 0 520 320" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                  <rect width="520" height="320" fill="#eaf0f7" />
+                  <path d="M-10 230 C110 200 170 262 280 220 S440 150 540 180" fill="none" stroke="#bcd7f3" stroke-width="26" stroke-linecap="round" />
+                  <g stroke="#fff" stroke-width="9" fill="none" stroke-linecap="round">
+                    <path d="M0 80 H520" /><path d="M0 150 H520" /><path d="M110 0 V320" /><path d="M300 0 V320" /><path d="M430 0 V320" /><path d="M0 280 L520 70" />
+                  </g>
+                  <g fill="#dbe5f1"><rect x="130" y="95" width="60" height="40" rx="6" /><rect x="320" y="95" width="90" height="40" rx="6" /><rect x="320" y="172" width="90" height="46" rx="6" /><rect x="20" y="165" width="70" height="50" rx="6" /></g>
+                  <path id="route" d="M70 270 L110 150 L300 150 L300 80 L430 80" fill="none" stroke="#2563eb" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 0" />
+                  <circle r="9" fill="#fff" stroke="#2563eb" stroke-width="3"><animateMotion dur="9s" repeatCount="indefinite" path="M70 270 L110 150 L300 150 L300 80 L430 80" /></circle>
+                  <g><circle cx="70" cy="270" r="11" fill="#10b981" stroke="#fff" stroke-width="3" /><circle cx="430" cy="80" r="11" fill="#ef4444" stroke="#fff" stroke-width="3" /></g>
+                  <g><circle cx="190" cy="150" r="14" fill="#f59e0b" stroke="#fff" stroke-width="3" /><circle cx="395" cy="198" r="14" fill="#10b981" stroke="#fff" stroke-width="3" /><circle cx="205" cy="48" r="14" fill="#94a3b8" stroke="#fff" stroke-width="3" /></g>
+                </svg>
+                <aside class="mon__list">
+                  <div class="mon__item"><span class="dot dot--blue"></span><div><b>Jasur K.</b><small>90A 123 BC</small></div><span class="pill pill--blue" data-i18n="s.road">В пути</span></div>
+                  <div class="mon__item"><span class="dot dot--amber"></span><div><b>Bobur T.</b><small>90C 789 FG</small></div><span class="pill pill--amber" data-i18n="s.back">Возвращается</span></div>
+                  <div class="mon__item"><span class="dot dot--green"></span><div><b>Aziz R.</b><small>90B 456 DE</small></div><span class="pill pill--green" data-i18n="s.free">Свободен</span></div>
+                  <div class="mon__item"><span class="dot dot--gray"></span><div><b>Sardor M.</b><small>90D 321 HJ</small></div><span class="pill pill--gray" data-i18n="s.off">Нет связи</span></div>
+                </aside>
+              </div>
+            </div>
+          </div>
+
+          <!-- T3 -->
+          <div class="pane" id="t3" role="tabpanel">
+            <div class="pane__text">
+              <h3 data-i18n="sc.3h">Доставки — фильтры, поиск и маршрут</h3>
+              <ul class="ticks">
+                <li data-i18n="sc.3a">Фильтры по статусу, автомобилю, водителю, периоду и цене</li>
+                <li data-i18n="sc.3b">На странице заказа — карта маршрута и пройденного пути</li>
+                <li data-i18n="sc.3c">Время начала, доставки и завершения</li>
+                <li data-i18n="sc.3d">Цена и расстояние считаются автоматически</li>
+              </ul>
+            </div>
+            <div class="win">
+              <div class="win__bar"><i></i><i></i><i></i><span>deliveries</span></div>
+              <div class="tbl">
+                <div class="chips"><span class="chip is-on" data-i18n="f.all">Все</span><span class="chip" data-i18n="s.road">В пути</span><span class="chip" data-i18n="s.done">Завершён</span></div>
+                <div class="tr tr--h"><span>№</span><span data-i18n="t.date">Дата</span><span data-i18n="t.driver">Водитель</span><span data-i18n="t.dist">Расстояние</span><span data-i18n="t.price">Цена</span><span data-i18n="t.status">Статус</span></div>
+                <div class="tr"><span>1</span><span>19.12 14:20</span><span>Jasur K.</span><span>5.7 km</span><span>114 000</span><span class="pill pill--blue" data-i18n="s.road">В пути</span></div>
+                <div class="tr"><span>2</span><span>19.12 11:05</span><span>Aziz R.</span><span>3.9 km</span><span>156 000</span><span class="pill pill--green" data-i18n="s.done">Завершён</span></div>
+                <div class="tr"><span>3</span><span>18.12 18:40</span><span>Bobur T.</span><span>8.3 km</span><span>41 500</span><span class="pill pill--green" data-i18n="s.done">Завершён</span></div>
+                <div class="tr"><span>4</span><span>18.12 09:12</span><span>Sardor M.</span><span>2.1 km</span><span>42 000</span><span class="pill pill--green" data-i18n="s.done">Завершён</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- T4 -->
+          <div class="pane" id="t4" role="tabpanel">
+            <div class="pane__text">
+              <h3 data-i18n="sc.4h">Отчёт — PDF в один клик</h3>
+              <ul class="ticks">
+                <li data-i18n="sc.4a">Общий отчёт, по водителю и по доставкам</li>
+                <li data-i18n="sc.4b">Любой период: от сегодняшнего дня до своего диапазона</li>
+                <li data-i18n="sc.4c">Скачайте или сразу просмотрите</li>
+                <li data-i18n="sc.4d">Латиница и кириллица отображаются правильно</li>
+              </ul>
+            </div>
+            <div class="win">
+              <div class="win__bar"><i></i><i></i><i></i><span>reports</span></div>
+              <div class="rep">
+                <div class="rep__top">
+                  <div><b data-i18n="r.title">Общий отчёт</b><small>01.12.2026 — 19.12.2026</small></div>
+                  <span class="btn btn--primary btn--sm"><i data-lucide="download"></i><span data-i18n="r.btn">Скачать PDF</span></span>
+                </div>
+                <div class="kpis kpis--4">
+                  <div class="kpi"><small data-i18n="m.income">Доход сегодня</small><b>38.2M</b></div>
+                  <div class="kpi"><small data-i18n="r.exp">Расход</small><b>9.4M</b></div>
+                  <div class="kpi"><small data-i18n="r.trips">Заказы</small><b>412</b></div>
+                  <div class="kpi"><small data-i18n="r.km">Пробег</small><b>3 180 km</b></div>
+                </div>
+                <div class="skeleton"><i></i><i></i><i></i><i></i></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ HOW IT WORKS ============ -->
+      <section class="section section--navy how" id="how">
+        <div class="how__bg" aria-hidden="true">
+          <span class="how__grid" data-parallax="0.08"></span>
+          <span class="how__orb how__orb--1" data-parallax="0.18"></span>
+          <span class="how__orb how__orb--2" data-parallax="-0.12"></span>
+        </div>
+        <div class="container how__inner">
+          <div class="head head--light" data-aos="fade-up">
+            <span class="eyebrow" data-i18n="hw.eyebrow">Как это работает</span>
+            <h2 data-i18n="hw.title">3 шага для старта</h2>
+          </div>
+
+          <div class="stepper" data-aos="fade-up">
+            <div class="stepper__track" aria-hidden="true">
+              <span class="stepper__fill"></span>
+              <span class="stepper__dot"></span>
+            </div>
+            <ol class="stepper__list">
+              <li class="sstep sstep--1">
+                <span class="sstep__node"><i data-lucide="database"></i></span>
+                <div class="sstep__body">
+                  <h3 data-i18n="hw.1t">Внесите данные автопарка</h3>
+                  <p data-i18n="hw.1d">Добавьте автомобили, тарифы и водителей. Временный пароль водителю выдаётся автоматически.</p>
+                </div>
+              </li>
+              <li class="sstep sstep--2">
+                <span class="sstep__node"><i data-lucide="smartphone"></i></span>
+                <div class="sstep__body">
+                  <h3 data-i18n="hw.2t">Водитель начинает работу</h3>
+                  <p data-i18n="hw.2d">В мобильном приложении открывается смена, передаётся GPS, выполняются заказы.</p>
+                </div>
+              </li>
+              <li class="sstep sstep--3">
+                <span class="sstep__node"><i data-lucide="line-chart"></i></span>
+                <div class="sstep__body">
+                  <h3 data-i18n="hw.3t">Вы наблюдаете и получаете отчёты</h3>
+                  <p data-i18n="hw.3d">В панели всё в реальном времени. В конце периода — готовый PDF-отчёт.</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ MOBILE ============ -->
+      <section class="section" id="mobile">
+        <div class="container">
+          <div class="mobile-card">
+            <div class="mobile__text" data-aos="fade-right">
+              <span class="eyebrow" data-i18n="mb.eyebrow">Для водителей</span>
+              <h2 data-i18n="mb.title">Приложение водителя связано с панелью</h2>
+              <p data-i18n="mb.lead">Водитель начинает работу со своего телефона — а вы сразу видите результат в панели.</p>
+              <ul class="mfeat">
+                <li><span class="mfeat__ico"><i data-lucide="timer"></i></span><span data-i18n="mb.a">Начало смены, перерыв и завершение</span></li>
+                <li><span class="mfeat__ico"><i data-lucide="satellite-dish"></i></span><span data-i18n="mb.b">Местоположение автоматически передаётся в панель</span></li>
+                <li><span class="mfeat__ico"><i data-lucide="package-check"></i></span><span data-i18n="mb.c">Этапы заказа: начало, доставка и возврат</span></li>
+                <li><span class="mfeat__ico"><i data-lucide="image-up"></i></span><span data-i18n="mb.d">Смена фото профиля и автомобиля (если вы разрешили)</span></li>
+              </ul>
+              <a href="#contact" class="btn btn--primary btn--lg mobile__cta" data-i18n="hero.cta1">Запросить бесплатное демо</a>
+            </div>
+
+            <div class="mobile__visual" data-aos="fade-left">
+              <div class="phone phone--a" data-parallax="-0.05">
+                <div class="phone__notch"></div>
+                <div class="phone__screen">
+                  <div class="app__top"><b data-i18n="mb.hello">Здравствуйте, Жасур</b><small>90A 123 BC</small></div>
+                  <div class="app__shift"><i data-lucide="play-circle"></i><div><b data-i18n="mb.shift">Смена открыта</b><small>08:30</small></div><span class="pill pill--green" data-i18n="mb.on">Активна</span></div>
+                  <svg class="app__map" viewBox="0 0 220 150" aria-hidden="true">
+                    <rect width="220" height="150" fill="#eaf0f7" />
+                    <g stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round"><path d="M0 40 H220" /><path d="M0 100 H220" /><path d="M60 0 V150" /><path d="M150 0 V150" /></g>
+                    <path d="M30 130 L60 100 L150 100 L150 40 L195 40" fill="none" stroke="#2563eb" stroke-width="4" stroke-linecap="round" />
+                    <circle cx="30" cy="130" r="7" fill="#10b981" stroke="#fff" stroke-width="2" /><circle cx="195" cy="40" r="7" fill="#ef4444" stroke="#fff" stroke-width="2" />
+                    <circle r="6" fill="#fff" stroke="#2563eb" stroke-width="3"><animateMotion dur="7s" repeatCount="indefinite" path="M30 130 L60 100 L150 100 L150 40 L195 40" /></circle>
+                  </svg>
+                  <div class="app__order"><div><small data-i18n="mb.order">Текущий заказ</small><b>5.7 km · 114 000</b></div><span class="app__btn" data-i18n="mb.done">Завершить</span></div>
+                </div>
+              </div>
+
+              <div class="phone phone--b" data-parallax="0.07">
+                <div class="phone__notch"></div>
+                <div class="phone__screen">
+                  <div class="app__top"><b data-i18n="mb.orders">Заказы</b><small>19.12.2026</small></div>
+                  <div class="app__list">
+                    <div class="app__li"><span class="dot dot--blue"></span><div><b>5.7 km</b><small>14:20</small></div><em>114 000</em></div>
+                    <div class="app__li"><span class="dot dot--green"></span><div><b>3.9 km</b><small>11:05</small></div><em>156 000</em></div>
+                    <div class="app__li"><span class="dot dot--green"></span><div><b>8.3 km</b><small>09:12</small></div><em>41 500</em></div>
+                    <div class="app__li"><span class="dot dot--green"></span><div><b>2.1 km</b><small>08:40</small></div><em>42 000</em></div>
+                  </div>
+                  <div class="app__total"><small data-i18n="m.income">Доход сегодня</small><b>353 500</b></div>
+                </div>
+              </div>
+
+              <div class="float float--m">
+                <span class="float__ico float__ico--green"><i data-lucide="map-pin-check"></i></span>
+                <div><b data-i18n="mb.chip">Местоположение отправлено</b><small>GPS · 5 s</small></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ FAQ ============ -->
+      <section class="section section--tint" id="faq">
+        <div class="container">
+          <div class="head" data-aos="fade-up">
+            <span class="eyebrow" data-i18n="fq.eyebrow">Вопросы и ответы</span>
+            <h2 data-i18n="fq.title">Часто задаваемые вопросы</h2>
+          </div>
+          <div class="faq" data-aos="fade-up">
+            <details open>
+              <summary data-i18n="fq.1q">Сколько времени занимает запуск системы?</summary>
+              <p data-i18n="fq.1a">Как только вы внесёте автомобили и водителей, панель сразу работает. С первичной настройкой мы поможем.</p>
+            </details>
+            <details>
+              <summary data-i18n="fq.2q">Есть ли отдельное приложение для водителей?</summary>
+              <p data-i18n="fq.2a">Да. Через мобильное приложение водитель открывает смену, выполняет заказы и передаёт своё местоположение.</p>
+            </details>
+            <details>
+              <summary data-i18n="fq.3q">Сколько это стоит?</summary>
+              <p data-i18n="fq.3a">Цена зависит от размера автопарка и нужных возможностей. Оставьте заявку — подготовим подходящее предложение.</p>
+            </details>
+            <details>
+              <summary data-i18n="fq.4q">Мои данные в безопасности?</summary>
+              <p data-i18n="fq.4a">Доступ ограничен по ролям, каждый запрос проверяется на сервере, а загруженные файлы открываются только после авторизации.</p>
+            </details>
+            <details>
+              <summary data-i18n="fq.5q">Можно ли посмотреть демо?</summary>
+              <p data-i18n="fq.5a">Конечно. Заполните форму ниже — согласуем время демонстрации.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ CONTACT / LEAD FORM ============ -->
+      <section class="section contact" id="contact">
+        <div class="container contact__grid">
+          <div class="contact__copy" data-aos="fade-right">
+            <span class="eyebrow eyebrow--light" data-i18n="ct.eyebrow">Начнём?</span>
+            <h2 data-i18n="ct.title">Оставьте заявку — мы подготовим демо и предложение</h2>
+            <p data-i18n="ct.lead">Заполните форму. Наша команда свяжется с вами и покажет решение для вашего автопарка.</p>
+            <ul class="contact__list">
+              <li><i data-lucide="clock-3"></i><span data-i18n="ct.p1">Быстро отвечаем в рабочее время</span></li>
+              <li><i data-lucide="presentation"></i><span data-i18n="ct.p2">Бесплатная демонстрация</span></li>
+              <li><i data-lucide="send"></i><span data-i18n="ct.p3">Заявка мгновенно приходит команде в Telegram</span></li>
+            </ul>
+          </div>
+
+          <form class="form" id="lead-form" novalidate data-aos="fade-left">
+            <div class="field">
+              <label for="f-name" data-i18n="fm.name">Ваше имя</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required minlength="2" maxlength="80" data-i18n-ph="fm.name.ph" placeholder="Например, Жасур Каримов" />
+            </div>
+            <div class="field">
+              <label for="f-phone" data-i18n="fm.phone">Номер телефона</label>
+              <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required placeholder="+998 90 123 45 67" />
+            </div>
+            <div class="field__row">
+              <div class="field">
+                <label for="f-company" data-i18n="fm.company">Компания</label>
+                <input id="f-company" name="company" type="text" maxlength="100" data-i18n-ph="fm.company.ph" placeholder="Название компании" />
+              </div>
+              <div class="field">
+                <label for="f-fleet" data-i18n="fm.fleet">Количество автомобилей</label>
+                <select id="f-fleet" name="fleet">
+                  <option value="1–5">1–5</option>
+                  <option value="6–20">6–20</option>
+                  <option value="21–50">21–50</option>
+                  <option value="50+">50+</option>
+                </select>
+              </div>
+            </div>
+            <div class="field">
+              <label for="f-msg" data-i18n="fm.msg">Комментарий (необязательно)</label>
+              <textarea id="f-msg" name="message" rows="3" maxlength="600" data-i18n-ph="fm.msg.ph" placeholder="Что вас интересует?"></textarea>
+            </div>
+            <!-- honeypot: real users never see or fill this -->
+            <div class="hp" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off" /></label></div>
+
+            <label class="consent">
+              <input type="checkbox" name="consent" required />
+              <span data-i18n="fm.consent">Согласен на обработку данных для связи со мной</span>
+            </label>
+
+            <button type="submit" class="btn btn--primary btn--lg btn--block" id="lead-btn">
+              <span data-i18n="fm.send">Отправить заявку</span>
+            </button>
+            <p class="form__status" id="lead-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+      <div class="container footer__inner">
+        <a href="#top" class="brand brand--light"><img src="/assets/logo.svg" alt="Логотип K-TMS" width="32" height="32" /><span>K-<b>TMS</b></span></a>
+        <p data-i18n="ft.copy">K-TMS — система управления транспортом от K-TECH для цифровизации автопарка.</p>
+        <small>© <span id="year"></span> K-TECH. K-TMS</small>
+      </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script defer src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+    <script defer src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script defer src="/js/i18n.js"></script>
+    <script defer src="/js/main.js"></script>
+  </body>
+</html>
