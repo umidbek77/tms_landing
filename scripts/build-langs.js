@@ -5,7 +5,14 @@ const path = require('path')
 
 const root = path.join(__dirname, '..')
 const SITE = 'https://k-tms.uz'
-const source = fs.readFileSync(path.join(root, 'index.html'), 'utf8')
+const crypto = require('crypto')
+const stamp = (file) => crypto.createHash('md5').update(fs.readFileSync(path.join(root, file))).digest('hex').slice(0, 8)
+let src = fs.readFileSync(path.join(root, 'index.html'), 'utf8')
+for (const file of ['css/style.css', 'js/i18n.js', 'js/main.js']) {
+  src = src.replace(new RegExp(`(/${file.replace('.', '\\.')})(\\?v=\\w+)?"`), `$1?v=${stamp(file)}"`)
+}
+fs.writeFileSync(path.join(root, 'index.html'), src)
+const source = src
 const sandbox = {}
 new Function('window', fs.readFileSync(path.join(root, 'js/i18n.js'), 'utf8'))(sandbox)
 const I18N = sandbox.I18N
@@ -92,7 +99,8 @@ function build(lang) {
   html = html.replace(/alt="K-TMS logotipi"/g, `alt="${m.logoAlt}"`)
   html = html.replace(/alt="K-TMS: boshqaruv paneli[^"]*"/, `alt="${esc(m.heroAlt)}"`)
   html = html.replace('aria-label="Asosiy menyu"', `aria-label="${m.nav}"`)
-  html = html.replace('<nav class="lang" aria-label="Til">', `<nav class="lang" aria-label="${m.sw}">`)
+  // language dropdown: current flag/code in the summary, active item in the menu
+  html = html.replace(/<summary aria-label="Til"><img src="\/assets\/flags\/uz\.svg"([^>]*)\/><span>UZ<\/span>/, `<summary aria-label="${m.sw}"><img src="/assets/flags/${lang}.svg"$1/><span>${lang.toUpperCase()}</span>`)
   html = html.replace(/ class="is-active" aria-current="true"/, '')
   html = html.replace(new RegExp(`(<a href="/${lang}/" hreflang="${lang}" lang="${lang}")`), '$1 class="is-active" aria-current="true"')
 

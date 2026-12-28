@@ -72,7 +72,7 @@ window.I18N = {
     'ft.8d': 'О важных событиях — сразу в панели: потеря GPS, новый заказ и другое.',
     'ft.9t': '3 языка, светлая и тёмная тема',
     'ft.9d': 'Панель на узбекском, русском и английском. Выберите удобную тему.',
-    'ft.copy': 'K-TMS — система управления транспортом от K-TECH для цифровизации автопарка.',
+    'ft.copy': 'K-TMS — система управления транспортом, созданная ООО «KHAREZMI-TECH» для цифровизации автопарка и логистики.',
 
     'sc.eyebrow': 'Что внутри',
     'sc.title': 'Простая, быстрая и понятная панель',
@@ -246,7 +246,7 @@ window.I18N = {
     'ft.8d': 'Important events right in the panel: GPS loss, a new order and more.',
     'ft.9t': '3 languages, light and dark mode',
     'ft.9d': 'The panel speaks Uzbek, Russian and English. Pick the theme that suits your eyes.',
-    'ft.copy': 'K-TMS — a transport management system by K-TECH to digitise your fleet.',
+    'ft.copy': 'K-TMS — a transport management system built by KHAREZMI-TECH LLC to digitise fleets and logistics.',
 
     'sc.eyebrow': 'What’s inside',
     'sc.title': 'A simple, fast and clear panel',

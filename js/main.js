@@ -19,6 +19,17 @@
 
   const refreshIcons = () => window.lucide?.createIcons();
 
+  /* ---------- language dropdown: close on outside click / Esc ---------- */
+  const langMenu = $('#lang');
+  if (langMenu) {
+    document.addEventListener('click', (e) => {
+      if (!langMenu.contains(e.target)) langMenu.removeAttribute('open');
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') langMenu.removeAttribute('open');
+    });
+  }
+
   /* ---------- header ---------- */
   const header = $('#header');
   const onScroll = () => header.classList.toggle('is-scrolled', window.scrollY > 24);
