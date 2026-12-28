@@ -1,5 +1,5 @@
 // Generates static /ru/ and /en/ pages from index.html (the Uzbek source) + js/i18n.js.
-// Run: npm run build   — commit the generated ru/ and en/ folders (Vercel needs no build step).
+// Run: npm run build:langs   — commit the generated ru/ and en/ folders (Vercel needs no build step).
 const fs = require('fs')
 const path = require('path')
 

@@ -53,7 +53,7 @@ Forma himoyasi: yashirin honeypot maydon, server tomonida tekshiruv va HTML-esca
 
 ## SEO
 
-- **Har bir til — alohida URL:** `/` (uz), `/ru/`, `/en/`, o'zaro `hreflang` bilan. `index.html` yoki `js/i18n.js` o'zgarsa: `npm run build` ni ishga tushirib, `ru/`, `en/` va `sitemap.xml` ni commit qiling.
+- **Har bir til — alohida URL:** `/` (uz), `/ru/`, `/en/`, o'zaro `hreflang` bilan. `index.html` yoki `js/i18n.js` o'zgarsa: `npm run build:langs` ni ishga tushirib, `ru/`, `en/` va `sitemap.xml` ni commit qiling.
 - `index.html`: title/description, canonical, Open Graph, Twitter Card, JSON-LD (Organization, WebSite, SoftwareApplication, FAQPage).
 - `robots.txt`, `sitemap.xml`, `site.webmanifest`, `favicon.ico`/`favicon.svg`.
 - **Domen:** hozircha hamma joyda `https://k-tms.uz` ishlatilgan (placeholder). Haqiqiy domen bo'lsa, `index.html`, `robots.txt`, `sitemap.xml` va `ALLOWED_ORIGIN` da almashtiring.
